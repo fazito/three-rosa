@@ -6,21 +6,44 @@
     "contact": "Contact",
     "works": {
       "main": "Projets",
-      "item1": "Projet 1",
-      "item2": "Projet 2",
-      "item3": "Projet 3",
-      "item4": "Projet 4",
-      "item5": "Projet 5",
-      "item6": "Projet 6",
-      "item7": "Projet 7",
-      "item8": "Projet 8",
-      "item9": "Projet 9",
-      "item10": "Projet 10"
+      "item1": "Lar Partido",
+      "item2": "Travail",
+      "item3": "In the Cage",
+      "item4": "Traces",
+      "item5": "Chinaskee",
+      "item6": "A bras ouverts",
+      "item7": "Rosa dos Ventos",
+      "item8": "Impôt sur l'Âme",
+      "item9": "Affiché",
+      "item10": "Metroville",
+      "item11": "Ben Patterson Performance",
+      "item12": "RE-cycle",
+      "item13": "Une montagne qui dort",
+      "item14": "Interior sem Fronteiras",
+      "item15": "Charogne",
+      "item16": "Keep walking"
     }
   },
   "hero": {
     "title": "Tiago Fazito",
     "subtitle": "Je transforme le quotidien en geste poétique",
     "cta": "Projets"
+  },
+   "worksData": {
+    "larPartido": {
+      "title": "Lar partido",
+      "caption": [
+        "Data: 2023",
+        "Série: 5 desenhos",
+        "Técnica: Desenho sobre papel",
+        "Dimensões: 42 X 29,7 cm (cada desenho)."
+      ],
+      "paragraphs": [
+        "A série se articula como uma investigação sobre arquitetura, identidade e deslocamento, tomando edifícios fragmentados como metáforas visuais de uma experiência subjetiva de não pertencimento. Essas construções “cortadas” são apropriadas como imagens de uma estética da ausência e da incompletude, onde a cidade se revela como espaço em constante transformação e ruptura.",
+        "A experiência de viver entre dois territórios é traduzida em uma poética do entre-lugar, onde a identidade se constitui de forma instável e híbrida. Nesse contexto, o trabalho dialoga com o conceito de Unheimlich, formulado por Sigmund Freud, que descreve a coexistência do familiar e do estranho. A arquitetura, tradicionalmente associada à ideia de lar e estabilidade, é aqui ressignificada como espaço de ambiguidade e tensão.",
+        "Os edifícios tornam-se, assim, projeções de um estado psíquico, operando como metáforas visuais do inconsciente, onde presença e ausência, interior e exterior, se confundem. A recusa da perspectiva tradicional reforça essa instabilidade perceptiva, aproximando a obra de uma desconstrução do espaço representacional e intensificando a sensação de deslocamento.",
+        "Dessa forma, a série propõe uma leitura da cidade como campo afetivo e simbólico, onde arquitetura e subjetividade se entrelaçam. O que emerge é uma cartografia fragmentada do lar, marcada por fissuras, cortes e ambiguidades — um espaço onde o familiar se torna inquietante e o pertencimento permanece em suspensão."
+      ]
+    }
   }
 }

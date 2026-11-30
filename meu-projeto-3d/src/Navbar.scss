@@ -7,9 +7,13 @@
   justify-content: space-between;
   align-items: center;
   padding: 10px 40px;
-  background: rgba(0, 0, 0, 0.2);
+  background: rgba(0, 0, 0, 0.4);
   backdrop-filter: blur(10px);
   pointer-events: auto;
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 100;
 
   .nav-brand-group {
     display: flex;
@@ -171,30 +175,71 @@
   }
 
   /* MEDIA QUERY INTEGRADA */
+    /* MEDIA QUERY INTEGRADA (MOBILE FULLSCREEN) */
   @media (max-width: 768px) {
     padding: 15px 20px;
 
     .menu-burger-btn {
       display: block;
+      position: relative;
+      z-index: 1001; /* Mantém o botão "✕" acima do fundo preto da tela cheia */
     }
 
     .nav-links {
       display: none;
       flex-direction: column;
-      position: absolute;
-      top: 70px;
+      justify-content: flex-start; /* Alinha os itens no topo da tela */
+      align-items: center;         /* Mantém centralizado na horizontal */
+      
+      position: fixed;
+      top: 0;
       left: 0;
-      width: 100%;
-      background: rgba(10, 10, 10, 0.95);
-      padding: 30px 0;
-      gap: 25px;
-      box-shadow: 0px 10px 15px rgba(0, 0, 0, 0.5);
+      width: 100vw;
+      height: 100vh;
+      z-index: 1000;
+      
+      background: rgba(10, 10, 10, 0.96);
+      backdrop-filter: blur(12px);
+      padding: 100px 20px 40px 20px; /* 100px no topo para não encostar no botão "✕" */
+      gap: 24px;
+      overflow-y: auto;
 
       &.mobile-aberto {
         display: flex;
       }
+
+      /* Aumenta ligeiramente os links para facilitar o toque no celular */
+      a, .dropdown-trigger-btn {
+        font-size: 20px;
+      }
+
+      /* Adapta o dropdown de Trabalhos para fluir bem no mobile */
+      .dropdown-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding-bottom: 0;
+        margin-bottom: 0;
+
+        .dropdown-menu {
+          position: static; /* Faz a lista empurrar os outros itens para baixo */
+          transform: none;
+          margin-top: 12px;
+          width: 220px;
+          max-height: 200px;
+          background-color: rgba(255, 255, 255, 0.05);
+          box-shadow: none;
+
+          a {
+            font-size: 15px;
+            text-align: center;
+            padding: 8px 15px;
+          }
+        }
+      }
     }
   }
+
 }
 
 @keyframes fadeInDropdown {

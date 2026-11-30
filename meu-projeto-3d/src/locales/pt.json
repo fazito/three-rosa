@@ -6,21 +6,59 @@
     "contact": "Contato",
     "works": {
       "main": "Trabalhos",
-      "item1": "Trabalho 1",
-      "item2": "Trabalho 2",
-      "item3": "Trabalho 3",
-      "item4": "Trabalho 4",
-      "item5": "Trabalho 5",
-      "item6": "Trabalho 6",
-      "item7": "Trabalho 7",
-      "item8": "Trabalho 8",
-      "item9": "Trabalho 9",
-      "item10": "Trabalho 10"
+      "item1": "Lar Partido",
+      "item2": "Travail",
+      "item3": "In the Cage",
+      "item4": "Traces",
+      "item5": "Chinaskee",
+      "item6": "A bras ouverts",
+      "item7": "Rosa dos Ventos",
+      "item8": "Imposto sobre a Alma",
+      "item9": "Afixado",
+      "item10": "Metroville",
+      "item11": "Ben Patterson",
+      "item12": "RE-cycle",
+      "item13": "Une montagne qui dort",
+      "item14": "Interior sem Fronteiras",
+      "item15": "Charogne",
+      "item16": "Keep walking"
     }
   },
   "hero": {
     "title": "Tiago Fazito",
     "subtitle": "Transformo o cotidiano em gesto poético",
     "cta": "Trabalhos"
+  }, 
+  "worksData": {
+    "larPartido": {
+      "title": "Lar partido",
+      "caption": [
+        "Data: 2023",
+        "Série: 5 desenhos",
+        "Técnica: Desenho sobre papel",
+        "Dimensões: 42 X 29,7 cm (cada desenho)."
+      ],
+      "paragraphs": [
+        "A série se articula como uma investigação sobre arquitetura, identidade e deslocamento, tomando edifícios fragmentados como metáforas visuais de uma experiência subjetiva de não pertencimento. Essas construções “cortadas” são apropriadas como imagens de uma estética da ausência e da incompletude, onde a cidade se revela como espaço em constante transformação e ruptura.",
+        "A experiência de viver entre dois territórios é traduzida em uma poética do entre-lugar, onde a identidade se constitui de forma instável e híbrida. Nesse contexto, o trabalho dialoga com o conceito de Unheimlich, formulado por Sigmund Freud, que descreve a coexistência do familiar e do estranho. A arquitetura, tradicionalmente associada à ideia de lar e estabilidade, é aqui ressignificada como espaço de ambiguidade e tensão.",
+        "Os edifícios tornam-se, assim, projeções de um estado psíquico, operando como metáforas visuais do inconsciente, onde presença e ausência, interior e exterior, se confundem. A recusa da perspectiva tradicional reforça essa instabilidade perceptiva, aproximando a obra de uma desconstrução do espaço representacional e intensificando a sensação de deslocamento.",
+        "Dessa forma, a série propõe uma leitura da cidade como campo afetivo e simbólico, onde arquitetura e subjetividade se entrelaçam. O que emerge é uma cartografia fragmentada do lar, marcada por fissuras, cortes e ambiguidades — um espaço onde o familiar se torna inquietante e o pertencimento permanece em suspensão."
+      ]
+    },
+    "travail": {
+      "title": "Trabalho",
+      "caption": [
+        "Data: 2014/2017",
+        "Série: 605 desenhos",
+        "Técnica: Desenho sobre papel",
+        "Dimensões: 15 X 21 cm (cada desenho)"
+      ],
+      "paragraphs": [
+        "A série se inscreve como uma reflexão sobre tempo, repetição e subjetividade na arte contemporânea, partindo de uma experiência de trabalho burocrático marcada pela monotonia e pelo automatismo. Em diálogo com o mito de Sísifo reinterpretado por Albert Camus, o projeto transforma a repetição cotidiana em procedimento artístico.",
+        "A produção diária de autorretratos ativa uma lógica de prática processual e serialidade, onde o gesto repetido funciona como resistência ao esvaziamento da experiência. O uso de carimbos, datas e materiais de escritório desloca elementos do universo administrativo para o campo artístico, operando uma ressignificação crítica do trabalho e aproximando a obra de estratégias de apropriação e ready-made.",
+        "Os carimbos com palavras introduzem uma dimensão de arquivo afetivo, registrando variações subjetivas dentro de uma estrutura rígida e repetitiva. Assim, o autorretrato deixa de ser representação estática e passa a operar como índice temporal e emocional, evidenciando a tensão entre padronização e singularidade.",
+        "Dessa forma, a série transforma a rotina burocrática em campo de experimentação estética, onde repetição, tempo e linguagem administrativa são reconfigurados como matéria sensível e crítica."
+      ]
+    }
   }
 }
