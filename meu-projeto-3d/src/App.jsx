@@ -1,13 +1,30 @@
-import { Suspense, useEffect } from 'react';
-import { Routes, Route, useNavigate } from 'react-router-dom';
+import { Suspense, useEffect } from "react";
+import { Routes, Route, useNavigate, useLocation } from "react-router-dom";
 import { Canvas } from "@react-three/fiber";
 import { OrbitControls, Stage, Html } from "@react-three/drei";
 import { useTranslation } from "react-i18next";
 import { Model } from "./Modelo";
 import { Navbar } from "./Navbar";
-import { WorkPage } from './WorkPage';
-import './App.scss';
+import { WorkPage } from "./WorkPage";
+import "./App.scss";
 
+// Garante que qualquer mudança de URL abra exatamente no topo (Desktop e Mobile)
+function ScrollToTop() {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    // 1. Rola a janela principal instantaneamente
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+    document.documentElement.scrollTop = 0;
+    document.body.scrollTop = 0;
+
+    // 2. Caso o scroll esteja preso em algum container interno no mobile
+    const appContainer = document.querySelector(".app-container");
+    if (appContainer) appContainer.scrollTop = 0;
+  }, [pathname]);
+
+  return null;
+}
 function Loader3D() {
   return (
     <Html center>
@@ -25,7 +42,7 @@ function HomePage() {
   const navigate = useNavigate();
 
   useEffect(() => {
-    document.title = 'Tiago Fazito';
+    document.title = "Tiago Fazito";
   }, []);
 
   return (
@@ -39,7 +56,7 @@ function HomePage() {
           </Suspense>
           <OrbitControls
             makeDefault
-            target={[0, 0, 0]} 
+            target={[0, 0, 0]}
             enableDamping
             enableZoom={true}
             minDistance={0.5}
@@ -54,7 +71,7 @@ function HomePage() {
           <p>{t("hero.subtitle")}</p>
           <button
             className="cta-button"
-            onClick={() => navigate('/trabalhos/lar-partido')}
+            onClick={() => navigate("/trabalhos/lar-partido")}
           >
             {t("hero.cta")}
           </button>
@@ -67,6 +84,7 @@ function HomePage() {
 function App() {
   return (
     <div className="app-container">
+      <ScrollToTop />
       {/* Menu fixo em todas as rotas */}
       <Navbar />
 
