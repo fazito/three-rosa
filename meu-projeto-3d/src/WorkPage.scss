@@ -28,6 +28,19 @@
     text-align: center;
   }
 
+  .work-back-btn {
+    margin-top: 24px;
+    font-size: 14px;
+    color: #555555;
+    text-decoration: none;
+    transition: color 0.2s ease, transform 0.2s ease;
+
+    &:hover {
+      color: config.$color-pink;
+      transform: translateX(-3px);
+    }
+  }
+
   .work-media-grid {
     width: 100%;
     display: grid;
@@ -61,7 +74,22 @@
           object-fit: contain;
         }
       }
+       &.landscape {
+        grid-template-columns: repeat(6, 1fr);
 
+        .work-media-item {
+          aspect-ratio: 4 / 3;
+        }
+
+        @media (max-width: 1024px) {
+          grid-template-columns: repeat(4, 1fr);
+        }
+
+        @media (max-width: 768px) {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 10px;
+        }
+      }
       @media (max-width: 1024px) {
         grid-template-columns: repeat(5, 1fr);
       }
@@ -98,7 +126,29 @@
         max-height: 540px;
         background: #000;
       }
+      .work-video-embed {
+        position: relative;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        background: #000000;
+        overflow: hidden;
+
+        iframe {
+          position: absolute;
+          inset: 0;
+          width: 100%;
+          height: 100%;
+          border: 0;
+        }
+      }
     }
+  }
+
+  /* SENTINELA INVISÍVEL DE SCROLL INFINITO */
+  .work-scroll-sentinel {
+    width: 100%;
+    height: 10px;
+    pointer-events: none;
   }
 
   .work-caption {
@@ -126,7 +176,8 @@
       text-align: left;
     }
   }
-    /* NAVEGAÇÃO DISCRETA NO TOPO */
+
+  /* NAVEGAÇÃO DISCRETA NO TOPO */
   .work-top-nav {
     width: 100%;
     display: flex;
@@ -155,7 +206,6 @@
     }
   }
 
-
   @media (max-width: 768px) {
     padding: 40px 20px 80px 20px;
 
@@ -176,7 +226,7 @@
   }
 }
 
-/* LIGHTBOX (MODAL AMPLIADO) */
+/* LIGHTBOX COM CARROSSEL DESLIZANTE (EMBLA) */
 .work-lightbox {
   position: fixed;
   inset: 0;
@@ -184,39 +234,66 @@
   background: rgba(10, 10, 10, 0.94);
   backdrop-filter: blur(6px);
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 40px;
-  touch-action: pan-y; // Permite detectar o swipe horizontal sem interferência do navegador
+  user-select: none;
 
-  .lightbox-content {
+  .embla-viewport {
+    overflow: hidden;
+    width: 100%;
+    height: 82vh;
+    cursor: grab;
+
+    &:active {
+      cursor: grabbing;
+    }
+  }
+
+  .embla-container {
     display: flex;
-    flex-direction: column;
+    height: 100%;
+    touch-action: pan-y pinch-zoom;
+  }
+
+  .embla-slide {
+    flex: 0 0 100%;
+    min-width: 0;
+    height: 100%;
+    display: flex;
     align-items: center;
-    max-width: 94vw;
-    max-height: 85vh;
+    justify-content: center;
+    padding: 0 60px;
+    box-sizing: border-box;
 
     img {
       max-width: 100%;
       max-height: 78vh;
       object-fit: contain;
       background: #ffffff;
-      padding: 8px;
+      padding: 16px;
       box-shadow: 0 12px 40px rgba(0, 0, 0, 0.7);
+      pointer-events: none;
     }
 
-    .lightbox-counter {
-      color: rgba(255, 255, 255, 0.7);
-      font-size: 13px;
-      margin-top: 12px;
-      letter-spacing: 1px;
+    .embla-placeholder {
+      width: 100%;
+      height: 100%;
     }
+  }
+
+  .lightbox-counter {
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 13px;
+    margin-top: 12px;
+    letter-spacing: 1px;
   }
 
   .lightbox-close {
     position: absolute;
-    top: 24px;
-    right: 30px;
+    top: 20px;
+    right: 26px;
+    z-index: 10;
     background: none;
     border: none;
     color: #ffffff;
@@ -232,24 +309,43 @@
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
+    z-index: 10;
     background: none;
     border: none;
     color: #ffffff;
-    font-size: 38px;
+    font-size: 54px;
     line-height: 1;
     cursor: pointer;
-    padding: 8px 10px;
-    user-select: none;
+    padding: 10px 20px;
 
     &:hover {
       color: config.$color-pink;
     }
 
-    &.prev {
-      left: 4px;
+    &.prev { left: 12px; }
+    &.next { right: 12px; }
+  }
+
+  @media (max-width: 768px) {
+    .embla-viewport {
+      height: 78vh;
     }
-    &.next {
-      right: 4px;
+
+    .embla-slide {
+      padding: 0 16px;
+
+      img {
+        padding: 8px;
+        max-height: 74vh;
+      }
+    }
+
+    .lightbox-nav {
+      font-size: 36px;
+      padding: 8px;
+
+      &.prev { left: 2px; }
+      &.next { right: 2px; }
     }
   }
 }

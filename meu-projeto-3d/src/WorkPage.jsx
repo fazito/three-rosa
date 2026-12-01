@@ -1,7 +1,8 @@
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect, useRef, useCallback } from "react";
 import { useParams, Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { CATALOGO_TRABALHOS, LISTA_TRABALHOS } from './worksCatalog';
+import useEmblaCarousel from "embla-carousel-react";
+import { CATALOGO_TRABALHOS, LISTA_TRABALHOS } from "./worksCatalog";
 import "./WorkPage.scss";
 
 const BATCH_SIZE = 60;
@@ -17,21 +18,27 @@ function WorkPageContent({ slug }) {
   const [lightboxIndex, setLightboxIndex] = useState(null);
   const [visibleCount, setVisibleCount] = useState(BATCH_SIZE);
   const loadMoreRef = useRef(null);
-  const touchStartX = useRef(null); // Guarda o ponto inicial do toque na tela
 
   const trabalho = CATALOGO_TRABALHOS[slug];
-    // Filtra apenas os trabalhos que já existem no catálogo e encontra o anterior/próximo
-  const trabalhosDisponiveis = LISTA_TRABALHOS.filter((item) => CATALOGO_TRABALHOS[item.slug]);
-  const indiceAtual = trabalhosDisponiveis.findIndex((item) => item.slug === slug);
-  const trabalhoAnterior = indiceAtual > 0 ? trabalhosDisponiveis[indiceAtual - 1] : null;
+  const itemLista = LISTA_TRABALHOS.find((item) => item.slug === slug);
+  const title = trabalho
+    ? t(`worksData.${trabalho.key}.title`)
+    : itemLista
+      ? t(`menu.works.${itemLista.id}`)
+      : t("work.comingSoon", "Em breve");
+
+  const trabalhosDisponiveis = LISTA_TRABALHOS.filter(
+    (item) => CATALOGO_TRABALHOS[item.slug],
+  );
+  const indiceAtual = trabalhosDisponiveis.findIndex(
+    (item) => item.slug === slug,
+  );
+  const trabalhoAnterior =
+    indiceAtual > 0 ? trabalhosDisponiveis[indiceAtual - 1] : null;
   const proximoTrabalho =
     indiceAtual !== -1 && indiceAtual < trabalhosDisponiveis.length - 1
       ? trabalhosDisponiveis[indiceAtual + 1]
       : null;
-
-  const title = trabalho
-    ? t(`worksData.${trabalho.key}.title`)
-    : t(`menu.works.${slug}`, "Em breve");
 
   const media = trabalho?.media || [];
   const isCompactGrid = media.length > COMPACT_THRESHOLD;
@@ -40,15 +47,15 @@ function WorkPageContent({ slug }) {
 
   const imagesOnly = media.filter((item) => item.type === "image");
 
-  // 1. Atualiza scroll e título da página (SEO)
+  // 1. Atualiza título da página (SEO)
   useEffect(() => {
-    window.scrollTo(0, 0);
     document.title = `${title} | Tiago Fazito`;
   }, [title]);
 
-  // 2. Carregamento progressivo 100% automático ao rolar (sem botão)
+  // 2. Carregamento progressivo automático via IntersectionObserver
   useEffect(() => {
-    if (!hasMore || !loadMoreRef.current) return;
+    const sentinel = loadMoreRef.current;
+    if (!hasMore || !sentinel) return;
 
     const observer = new IntersectionObserver(
       (entries) => {
@@ -56,41 +63,25 @@ function WorkPageContent({ slug }) {
           setVisibleCount((prev) => Math.min(prev + BATCH_SIZE, media.length));
         }
       },
-      { rootMargin: "600px" }, // Carrega o próximo lote 600px antes de chegar ao fim
+      {
+        root: null,
+        rootMargin: "700px 0px",
+        threshold: 0,
+      },
     );
 
-    observer.observe(loadMoreRef.current);
+    observer.observe(sentinel);
     return () => observer.disconnect();
-  }, [hasMore, media.length]);
-
-  // 3. Navegação pelo teclado no Lightbox
-  useEffect(() => {
-    if (lightboxIndex === null || imagesOnly.length === 0) return;
-
-    const handleKeyDown = (e) => {
-      if (e.key === "Escape") setLightboxIndex(null);
-      if (e.key === "ArrowRight") {
-        setLightboxIndex((prev) => (prev + 1) % imagesOnly.length);
-      }
-      if (e.key === "ArrowLeft") {
-        setLightboxIndex(
-          (prev) => (prev - 1 + imagesOnly.length) % imagesOnly.length,
-        );
-      }
-    };
-
-    window.addEventListener("keydown", handleKeyDown);
-    return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [lightboxIndex, imagesOnly.length]);
+  }, [hasMore, visibleCount, media.length]);
 
   if (!trabalho) {
     return (
       <main className="work-page">
         <div className="work-container">
           <h1 className="work-title">{title}</h1>
-          <p>Conteúdo em preparação.</p>
+          <p>{t("work.inPreparation", "Conteúdo em preparação.")}</p>
           <Link to="/" className="work-back-btn">
-            ← Voltar para o início
+            {t("work.backHome", "← Voltar para o início")}
           </Link>
         </div>
       </main>
@@ -107,51 +98,16 @@ function WorkPageContent({ slug }) {
     if (idx !== -1) setLightboxIndex(idx);
   };
 
-  const fecharLightbox = () => setLightboxIndex(null);
-
-  const proximaImagem = (e) => {
-    e?.stopPropagation();
-    setLightboxIndex((prev) => (prev + 1) % imagesOnly.length);
-  };
-
-  const imagemAnterior = (e) => {
-    e?.stopPropagation();
-    setLightboxIndex(
-      (prev) => (prev - 1 + imagesOnly.length) % imagesOnly.length,
-    );
-  };
-  const handleTouchStart = (e) => {
-    touchStartX.current = e.touches[0].clientX;
-  };
-
-  const handleTouchEnd = (e) => {
-    if (touchStartX.current === null || imagesOnly.length <= 1) return;
-
-    const touchEndX = e.changedTouches[0].clientX;
-    const diff = touchStartX.current - touchEndX;
-
-    // Deslizou para a esquerda -> próxima imagem
-    if (diff > 50) {
-      setLightboxIndex((prev) => (prev + 1) % imagesOnly.length);
-    }
-    // Deslizou para a direita -> imagem anterior
-    else if (diff < -50) {
-      setLightboxIndex(
-        (prev) => (prev - 1 + imagesOnly.length) % imagesOnly.length,
-      );
-    }
-
-    touchStartX.current = null;
-  };
-
   return (
     <main className="work-page">
       <article className="work-container">
-        {/* 1. TÍTULO DO TRABALHO */}
-         {/* NAVEGAÇÃO DISCRETA ENTRE TRABALHOS NO TOPO */}
+        {/* NAVEGAÇÃO DISCRETA NO TOPO */}
         <nav className="work-top-nav" aria-label="Navegação entre trabalhos">
           {trabalhoAnterior ? (
-            <Link to={`/trabalhos/${trabalhoAnterior.slug}`} className="work-nav-link prev">
+            <Link
+              to={`/trabalhos/${trabalhoAnterior.slug}`}
+              className="work-nav-link prev"
+            >
               ← {t(`menu.works.${trabalhoAnterior.id}`)}
             </Link>
           ) : (
@@ -159,18 +115,25 @@ function WorkPageContent({ slug }) {
           )}
 
           {proximoTrabalho ? (
-            <Link to={`/trabalhos/${proximoTrabalho.slug}`} className="work-nav-link next">
+            <Link
+              to={`/trabalhos/${proximoTrabalho.slug}`}
+              className="work-nav-link next"
+            >
               {t(`menu.works.${proximoTrabalho.id}`)} →
             </Link>
           ) : (
             <span />
           )}
         </nav>
+
+        {/* 1. TÍTULO DO TRABALHO */}
         <h1 className="work-title">{title}</h1>
 
-        {/* 2. CAMPO VARIÁVEL DE MÍDIAS (Grade normal ou compacta para muitos itens) */}
+        {/* 2. CAMPO VARIÁVEL DE MÍDIAS */}
         <div
-          className={`work-media-grid count-${media.length} ${isCompactGrid ? "compact-grid" : ""}`}
+          className={`work-media-grid ${media.length === 1 ? 'count-1' : ''} ${
+            isCompactGrid ? 'compact-grid' : ''
+          } ${trabalho.orientation === 'landscape' ? 'landscape' : ''}`}
         >
           {visibleMedia.map((item, index) => (
             <div key={item.src || index} className="work-media-item">
@@ -182,6 +145,14 @@ function WorkPageContent({ slug }) {
                   loading="lazy"
                   decoding="async"
                 />
+              ) : item.type === "vimeo" ? (
+                <div className="work-video-embed">
+                  <iframe
+                    src={"https://player." + "vimeo.com" + "/video/" + item.vimeoId}
+                    title={item.title || title}
+                    allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media"
+                  />
+                </div>
               ) : (
                 <video
                   src={item.src}
@@ -216,56 +187,121 @@ function WorkPageContent({ slug }) {
         </div>
       </article>
 
-      {/* LIGHTBOX (IMAGEM AMPLIADA COM NAVEGAÇÃO) */}
+      {/* LIGHTBOX COM DESLIZE REAL (EMBLA CAROUSEL) */}
       {lightboxIndex !== null && (
-        <div
-          className="work-lightbox"
-          onClick={fecharLightbox}
-          onTouchStart={handleTouchStart}
-          onTouchEnd={handleTouchEnd}
-        >
-          <button
-            className="lightbox-close"
-            onClick={fecharLightbox}
-            aria-label="Fechar"
-          >
-            ✕
-          </button>
-
-          {imagesOnly.length > 1 && (
-            <button
-              className="lightbox-nav prev"
-              onClick={imagemAnterior}
-              aria-label="Anterior"
-            >
-              ‹
-            </button>
-          )}
-
-          <div
-            className="lightbox-content"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <img
-              src={imagesOnly[lightboxIndex].src}
-              alt={imagesOnly[lightboxIndex].alt || title}
-            />
-            <span className="lightbox-counter">
-              {lightboxIndex + 1} / {imagesOnly.length}
-            </span>
-          </div>
-
-          {imagesOnly.length > 1 && (
-            <button
-              className="lightbox-nav next"
-              onClick={proximaImagem}
-              aria-label="Próxima"
-            >
-              ›
-            </button>
-          )}
-        </div>
+        <LightboxCarousel
+          images={imagesOnly}
+          initialIndex={lightboxIndex}
+          title={title}
+          onClose={() => setLightboxIndex(null)}
+        />
       )}
     </main>
+  );
+}
+
+// Componente isolado do Lightbox com física de arraste real e carregamento sob demanda
+function LightboxCarousel({ images, initialIndex, title, onClose }) {
+  const [currentIndex, setCurrentIndex] = useState(initialIndex);
+  const [emblaRef, emblaApi] = useEmblaCarousel({
+    startIndex: initialIndex,
+    loop: true,
+    dragFree: false,
+  });
+
+  const scrollPrev = useCallback(
+    (e) => {
+      e?.stopPropagation();
+      emblaApi?.scrollPrev();
+    },
+    [emblaApi],
+  );
+
+  const scrollNext = useCallback(
+    (e) => {
+      e?.stopPropagation();
+      emblaApi?.scrollNext();
+    },
+    [emblaApi],
+  );
+
+  // Sincroniza o contador conforme o usuário arrasta os slides
+  useEffect(() => {
+    if (!emblaApi) return;
+    const onSelect = () => setCurrentIndex(emblaApi.selectedScrollSnap());
+    emblaApi.on("select", onSelect);
+    return () => emblaApi.off("select", onSelect);
+  }, [emblaApi]);
+
+  // Navegação por teclado (Setas e ESC)
+  useEffect(() => {
+    const handleKeyDown = (e) => {
+      if (e.key === "Escape") onClose();
+      if (e.key === "ArrowRight") emblaApi?.scrollNext();
+      if (e.key === "ArrowLeft") emblaApi?.scrollPrev();
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [emblaApi, onClose]);
+
+  return (
+    <div className="work-lightbox" onClick={onClose}>
+      <button className="lightbox-close" onClick={onClose} aria-label="Fechar">
+        ✕
+      </button>
+
+      {images.length > 1 && (
+        <button
+          className="lightbox-nav prev"
+          onClick={scrollPrev}
+          aria-label="Anterior"
+        >
+          ‹
+        </button>
+      )}
+
+      {/* Viewport do Embla: ocupa toda a área deslizável */}
+      <div
+        className="embla-viewport"
+        ref={emblaRef}
+        onClick={(e) => e.stopPropagation()}
+      >
+        <div className="embla-container">
+          {images.map((img, idx) => {
+            // Renderiza a imagem real apenas no slide atual e nos 2 vizinhos
+            const dist = Math.abs(idx - currentIndex);
+            const isNear = dist <= 2 || dist >= images.length - 2;
+
+            return (
+              <div className="embla-slide" key={img.src || idx}>
+                {isNear ? (
+                  <img
+                    src={img.src}
+                    alt={img.alt || `${title} - ${idx + 1}`}
+                    draggable={false}
+                  />
+                ) : (
+                  <div className="embla-placeholder" />
+                )}
+              </div>
+            );
+          })}
+        </div>
+      </div>
+
+      <span className="lightbox-counter">
+        {currentIndex + 1} / {images.length}
+      </span>
+
+      {images.length > 1 && (
+        <button
+          className="lightbox-nav next"
+          onClick={scrollNext}
+          aria-label="Próxima"
+        >
+          ›
+        </button>
+      )}
+    </div>
   );
 }

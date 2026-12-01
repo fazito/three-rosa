@@ -1,13 +1,12 @@
-// Adiciona os módulos modernos necessários
 @use "sass:map";
-@use 'config';
+@use "config";
 
 .navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 10px 40px;
-  background: rgba(0, 0, 0, 0.4);
+  background: rgba(0, 0, 0, 0.75);
   backdrop-filter: blur(10px);
   pointer-events: auto;
   position: sticky;
@@ -25,7 +24,7 @@
       color: config.$color-white;
       text-decoration: none;
       font-size: 22px;
-      font-weight: map.get(config.$font-weights, "black"); // Corrigido aqui
+      font-weight: map.get(config.$font-weights, "black");
       letter-spacing: 1px;
       transition: opacity 0.2s;
 
@@ -45,10 +44,11 @@
         padding: 2px 4px;
         cursor: pointer;
         font-size: 11px;
-        font-weight: map.get(config.$font-weights, "medium"); // Corrigido aqui
+        font-weight: map.get(config.$font-weights, "medium");
         transition: color 0.2s;
 
-        &:hover, &.active {
+        &:hover,
+        &.active {
           color: config.$color-pink;
         }
       }
@@ -105,7 +105,7 @@
       .dropdown-trigger-btn {
         background: none;
         border: none;
-        color: white;
+        color: #ffffff;
         font-size: 16px;
         font-weight: 500;
         cursor: pointer;
@@ -113,7 +113,7 @@
         font-family: inherit;
         display: flex;
         align-items: center;
-        gap: 5px;
+        gap: 6px;
         transition: color 0.2s;
 
         &:hover {
@@ -132,10 +132,10 @@
         top: 100%;
         left: 50%;
         transform: translateX(-50%);
-        background-color: rgba(15, 15, 15, 0.95);
+        background-color: rgba(15, 15, 15, 0.96);
         backdrop-filter: blur(10px);
-        min-width: 180px;
-        box-shadow: 0px 8px 16px rgba(0,0,0,0.6);
+        min-width: 190px;
+        box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.6);
         border-radius: 6px;
         padding: 10px 0;
         margin-top: 10px;
@@ -154,8 +154,10 @@
           text-decoration: none;
           display: block;
           font-size: 14px;
-          text-align: left;
-          transition: background-color 0.2s, color 0.2s;
+          text-align: center;
+          transition:
+            background-color 0.2s,
+            color 0.2s;
 
           &:hover {
             background-color: rgba(255, 0, 127, 0.15);
@@ -174,72 +176,97 @@
     }
   }
 
-  /* MEDIA QUERY INTEGRADA */
-    /* MEDIA QUERY INTEGRADA (MOBILE FULLSCREEN) */
+  /* MEDIA QUERY INTEGRADA (MOBILE FULLSCREEN) */
   @media (max-width: 768px) {
     padding: 15px 20px;
+    // Remove o backdrop-filter da barra no mobile para não prender o menu fixed dentro dela
+    backdrop-filter: none;
+    background: rgba(10, 10, 10, 0.92);
 
     .menu-burger-btn {
       display: block;
       position: relative;
-      z-index: 1001; /* Mantém o botão "✕" acima do fundo preto da tela cheia */
+      z-index: 1001;
     }
 
     .nav-links {
-      display: none;
-      flex-direction: column;
-      justify-content: flex-start; /* Alinha os itens no topo da tela */
-      align-items: center;         /* Mantém centralizado na horizontal */
-      
       position: fixed;
       top: 0;
       left: 0;
       width: 100vw;
       height: 100vh;
+      height: 100dvh;
+      background-color: #0a0a0a;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      gap: 26px;
+      padding: 80px 20px 40px 20px;
+      box-sizing: border-box;
       z-index: 1000;
-      
-      background: rgba(10, 10, 10, 0.96);
-      backdrop-filter: blur(12px);
-      padding: 100px 20px 40px 20px; /* 100px no topo para não encostar no botão "✕" */
-      gap: 24px;
       overflow-y: auto;
 
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition:
+        opacity 0.25s ease,
+        visibility 0.25s ease;
+
       &.mobile-aberto {
-        display: flex;
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
       }
 
-      /* Aumenta ligeiramente os links para facilitar o toque no celular */
-      a, .dropdown-trigger-btn {
+      /* Mesmo tamanho e alinhamento para TODOS os itens principais (links e botão Trabalhos) */
+      > a,
+      .dropdown-container .dropdown-trigger-btn {
         font-size: 20px;
+        font-weight: 500;
+        color: #ffffff;
+        justify-content: center;
+        text-align: center;
+        margin: 0 auto;
       }
 
-      /* Adapta o dropdown de Trabalhos para fluir bem no mobile */
+      > a.nav-btn-destaque {
+        padding: 10px 28px;
+      }
+
       .dropdown-container {
+        width: 100%;
+        padding-bottom: 0;
+        margin-bottom: 0;
         display: flex;
         flex-direction: column;
         align-items: center;
-        padding-bottom: 0;
-        margin-bottom: 0;
 
-        .dropdown-menu {
-          position: static; /* Faz a lista empurrar os outros itens para baixo */
-          transform: none;
-          margin-top: 12px;
-          width: 220px;
-          max-height: 200px;
-          background-color: rgba(255, 255, 255, 0.05);
-          box-shadow: none;
+        .dropdown-trigger-btn.ativo-mobile {
+          color: config.$color-pink;
+        }
+      }
 
-          a {
-            font-size: 15px;
-            text-align: center;
-            padding: 8px 15px;
-          }
+      .dropdown-menu {
+        position: static;
+        transform: none;
+        width: 100%;
+        max-width: 280px;
+        margin-top: 16px;
+        background-color: rgba(255, 255, 255, 0.06);
+        box-shadow: none;
+        animation: none;
+
+        a {
+          text-align: center;
+          font-size: 17px;
+          padding: 10px 16px;
         }
       }
     }
   }
-
 }
 
 @keyframes fadeInDropdown {

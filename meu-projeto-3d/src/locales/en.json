@@ -6,7 +6,7 @@
     "contact": "Contact",
     "works": {
       "main": "Works",
-       "item1": "Lar Partido",
+      "item1": "Lar Partido",
       "item2": "Travail",
       "item3": "In the Cage",
       "item4": "Traces",
@@ -29,21 +29,72 @@
     "subtitle": "I transform the everyday into a poetic gesture",
     "cta": "Works"
   },
-   "worksData": {
+  "worksData": {
     "larPartido": {
-      "title": "Lar partido",
+      "title": "Broken Home",
       "caption": [
-        "Data: 2023",
-        "Série: 5 desenhos",
-        "Técnica: Desenho sobre papel",
-        "Dimensões: 42 X 29,7 cm (cada desenho)."
+        "Date: 2023",
+        "Series: 5 drawings",
+        "Technique: Drawing on paper",
+        "Dimensions: 42 X 29.7 cm (each drawing)."
       ],
       "paragraphs": [
-        "A série se articula como uma investigação sobre arquitetura, identidade e deslocamento, tomando edifícios fragmentados como metáforas visuais de uma experiência subjetiva de não pertencimento. Essas construções “cortadas” são apropriadas como imagens de uma estética da ausência e da incompletude, onde a cidade se revela como espaço em constante transformação e ruptura.",
-        "A experiência de viver entre dois territórios é traduzida em uma poética do entre-lugar, onde a identidade se constitui de forma instável e híbrida. Nesse contexto, o trabalho dialoga com o conceito de Unheimlich, formulado por Sigmund Freud, que descreve a coexistência do familiar e do estranho. A arquitetura, tradicionalmente associada à ideia de lar e estabilidade, é aqui ressignificada como espaço de ambiguidade e tensão.",
-        "Os edifícios tornam-se, assim, projeções de um estado psíquico, operando como metáforas visuais do inconsciente, onde presença e ausência, interior e exterior, se confundem. A recusa da perspectiva tradicional reforça essa instabilidade perceptiva, aproximando a obra de uma desconstrução do espaço representacional e intensificando a sensação de deslocamento.",
-        "Dessa forma, a série propõe uma leitura da cidade como campo afetivo e simbólico, onde arquitetura e subjetividade se entrelaçam. O que emerge é uma cartografia fragmentada do lar, marcada por fissuras, cortes e ambiguidades — um espaço onde o familiar se torna inquietante e o pertencimento permanece em suspensão."
+        "The series unfolds as an investigation into architecture, identity, and displacement, taking fragmented buildings as visual metaphors for a subjective experience of non-belonging. These “cut” structures are appropriated as images of an aesthetics of absence and incompleteness, where the city reveals itself as a space in constant transformation and rupture.",
+        "The experience of living between two territories is translated into a poetics of the in-between, where identity is formed in an unstable and hybrid manner. Within this context, the work dialogues with the concept of Unheimlich (the uncanny), formulated by Sigmund Freud, which describes the coexistence of the familiar and the strange. Architecture, traditionally associated with the idea of home and stability, is resignified here as a space of ambiguity and tension.",
+        "The buildings thus become projections of a psychic state, operating as visual metaphors of the unconscious, where presence and absence, interior and exterior, blur together. The rejection of traditional perspective reinforces this perceptual instability, bringing the work closer to a deconstruction of representational space and intensifying the sense of displacement.",
+        "In this way, the series proposes a reading of the city as an affective and symbolic field, where architecture and subjectivity intertwine. What emerges is a fragmented cartography of home, marked by fissures, cuts, and ambiguities—a space where the familiar becomes unsettling and belonging remains in suspension."
+      ]
+    },
+    "travail": {
+      "title": "Travail (Work)",
+      "caption": [
+        "Date: 2014/2017",
+        "Series: 605 drawings",
+        "Technique: Drawing on paper",
+        "Dimensions: 15 X 21 cm (each drawing)"
+      ],
+      "paragraphs": [
+        "The series stands as a reflection on time, repetition, and subjectivity in contemporary art, stemming from an experience of bureaucratic labor marked by monotony and automatism. In dialogue with the myth of Sisyphus as reinterpreted by Albert Camus, the project transforms daily repetition into an artistic procedure.",
+        "The daily production of self-portraits activates a logic of processual practice and seriality, where the repeated gesture functions as resistance against the hollowing out of experience. The use of rubber stamps, dates, and office supplies displaces elements from the administrative realm into the artistic field, performing a critical resignification of labor and aligning the work with strategies of appropriation and the ready-made.",
+        "The word stamps introduce a dimension of affective archive, recording subjective variations within a rigid and repetitive structure. Thus, the self-portrait ceases to be a static representation and begins to operate as a temporal and emotional index, highlighting the tension between standardization and singularity.",
+        "Through this approach, the series transforms bureaucratic routine into a field of aesthetic experimentation, where repetition, time, and administrative language are reconfigured as sensitive and critical matter."
+      ]
+    },
+    "inTheCage": {
+      "title": "In the CAGE (The Painter of Contemporary Life)",
+      "caption": [
+        "Date: 2014/2015",
+        "Technique: Color video, silent, 33min32 (loop), Paris"
+      ],
+      "paragraphs": [
+        "“In the CAGE” is configured as an installation that articulates surveillance, time, and subjectivity within the context of contemporary life. Through the appropriation of security camera footage, the work situates itself within a logic of surveillance aesthetics, where the artist transforms a functional device into a tool for poetic production.",
+        "The sequential editing of fragments, organized chronologically, constructs a narrative based on duration and repetition, highlighting the continuous flow of days and the dilution of individuality within daily labor. The artist appears as a recurring, almost anonymous figure, aligning the work with a reflection on presence and erasure.",
+        "The title simultaneously evokes a sense of confinement—alluding to the idea of enclosure—and dialogues with John Cage, suggesting a reading of the everyday as composition, where chance and repetition structure experience. Meanwhile, the subtitle establishes an interlocution with Charles Baudelaire, updating the figure of the “painter of modern life” for the contemporary context, marked by technological mediation and alienated labor.",
+        "By utilizing a security monitor as an exhibition support, the work reinforces a dimension of contextual displacement and institutional critique, resonating with practices that explore closed-circuit systems and low-resolution imagery as language.",
+        "Thus, the work creates tension around the artist's identity—trained in painting, yet embedded within a bureaucratic system—proposing an ironic reflection on the place of art and the artist today. “In the CAGE” emerges as a kind of expanded self-portrait, where surveillance, repetition, and technological mediation redefine the pictorial gesture as the capture and editing of the real."
+      ]
+    },
+        "traces": {
+      "title": "Traces",
+      "caption": [
+        "Date: 2013",
+        "Series: 96 drawings",
+        "Technique: Drawing on paper, digital print on transparency, GPS",
+        "Dimensions: 29.7 x 21 cm (each drawing)."
+      ],
+      "paragraphs": [
+        "The series proposes a poetic investigation into the concept of the trace as a central device in contemporary art, articulating memory, body, and territory. “Traces” operates within the realm of process and urban drift (dérive), aligning itself with Situationist practices, where walking becomes an artistic gesture and a method for generating meaning.",
+        "Over the course of 96 days, the artist turns his gaze toward the infra-ordinary—a concept developed by Georges Perec that calls for radical attention to the banal, to what usually goes unnoticed in everyday life. Rather than seeking the extraordinary, Perec suggests investigating what is always present yet rarely perceived: repeated gestures, ordinary landscapes, urban rhythms. In this sense, the work engages in a practice of re-educating the gaze, where drawing functions as a tool for deceleration and the inscription of the everyday.",
+        "Drawing ceases to be mere representation to become a record of experience, highlighting time, the body in motion, and a sensitive relationship with urban space. The layering of hand-drawn lines and GPS routes makes explicit a tension between analog and digital, real and virtual, establishing a logic of strata, archive, and subjective cartography.",
+        "In confronting the city, the artist inscribes his gesture within the historical continuity of urban space, producing a kind of archaeology of the present. Each trace becomes the vestige of a lived experience—at once singular and anonymous, much like the city itself.",
+        "Thus, “Traces” takes shape as an assemblage of fragments, where the relationship between memory and forgetting is materialized. What remains is not the totality of the experience, but its residues: tracks, layers, and inscriptions—evidence of a practice that transforms the everyday into sensitive and reflective matter."
       ]
     }
+
+  },
+  "work": {
+    "comingSoon": "Coming soon",
+    "inPreparation": "Content in preparation.",
+    "backHome": "← Back to home"
   }
 }

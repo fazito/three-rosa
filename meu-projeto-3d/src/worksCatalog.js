@@ -1,13 +1,21 @@
 const desenhosTrabalho = Array.from({ length: 605 }, (_, i) => {
   const num = i + 1;
   return {
-    type: 'image',
+    type: "image",
     thumb: `/trabalhos/trabalho/thumbs/travail-${num}.webp`,
     src: `/trabalhos/trabalho/full/travail-${num}.webp`,
     alt: `Trabalho - ${num} / 605`,
   };
 });
-
+const desenhosTraces = Array.from({ length: 95 }, (_, i) => {
+  const num = i + 1;
+  return {
+    type: "image",
+    thumb: `/trabalhos/traces/thumbs/traces-${num}.webp`,
+    src: `/trabalhos/traces/full/traces-${num}.webp`,
+    alt: `Traces - ${num} / 95`,
+  };
+});
 
 export const CATALOGO_TRABALHOS = {
   "lar-partido": {
@@ -22,11 +30,30 @@ export const CATALOGO_TRABALHOS = {
       { type: "image", src: "/trabalhos/lar-partido/LP-05.jpg" },
     ],
   },
-  'travail': {
-    id: 'item2',
-    key: 'travail',
-    slug: 'travail',
+  travail: {
+    id: "item2",
+    key: "travail",
+    slug: "travail",
     media: desenhosTrabalho,
+  },
+  "in-the-cage": {
+    id: "item3",
+    key: "inTheCage",
+    slug: "in-the-cage",
+    media: [
+      {
+        type: "vimeo",
+        vimeoId: "110011060",
+        title: "In the CAGE (O pintor da vida contemporânea)",
+      },
+    ],
+  },
+  "traces": {
+    id: "item4",
+    key: "traces",
+    slug: "traces",
+    orientation: "landscape",
+    media: desenhosTraces,
   },
 };
 

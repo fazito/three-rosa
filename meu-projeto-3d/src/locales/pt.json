@@ -28,7 +28,7 @@
     "title": "Tiago Fazito",
     "subtitle": "Transformo o cotidiano em gesto poético",
     "cta": "Trabalhos"
-  }, 
+  },
   "worksData": {
     "larPartido": {
       "title": "Lar partido",
@@ -46,7 +46,7 @@
       ]
     },
     "travail": {
-      "title": "Trabalho",
+      "title": "Travail(Trabalho)",
       "caption": [
         "Data: 2014/2017",
         "Série: 605 desenhos",
@@ -59,6 +59,41 @@
         "Os carimbos com palavras introduzem uma dimensão de arquivo afetivo, registrando variações subjetivas dentro de uma estrutura rígida e repetitiva. Assim, o autorretrato deixa de ser representação estática e passa a operar como índice temporal e emocional, evidenciando a tensão entre padronização e singularidade.",
         "Dessa forma, a série transforma a rotina burocrática em campo de experimentação estética, onde repetição, tempo e linguagem administrativa são reconfigurados como matéria sensível e crítica."
       ]
+    },
+    "inTheCage": {
+      "title": "In the CAGE (O pintor da vida contemporânea)",
+      "caption": [
+        "Data: 2014/2015",
+        "Técnica: Vídeo colorido, silencioso, 33min32 (loop), Paris"
+      ],
+      "paragraphs": [
+        "“In the CAGE” se configura como uma instalação que articula vigilância, tempo e subjetividade no contexto da vida contemporânea. A partir da apropriação de imagens de câmeras de segurança, o trabalho se insere em uma lógica de estética da vigilância, onde o artista transforma um dispositivo funcional em ferramenta de produção poética.",
+        "A edição sequencial dos fragmentos, organizados cronologicamente, constrói uma narrativa baseada na duração e repetição, evidenciando o fluxo contínuo dos dias e a diluição da individualidade no cotidiano laboral. O artista aparece como figura recorrente, quase anônima, aproximando a obra de uma reflexão sobre presença e apagamento.",
+        "O título evoca simultaneamente a sensação de confinamento — remetendo à ideia de clausura — e dialoga com John Cage, sugerindo uma leitura do cotidiano como composição, onde o acaso e a repetição estruturam a experiência. Já o subtítulo estabelece uma interlocução com Charles Baudelaire, atualizando a figura do “pintor da vida moderna” para o contexto contemporâneo, marcado pela mediação tecnológica e pelo trabalho alienado.",
+        "Ao utilizar um monitor de segurança como suporte expositivo, a obra reforça uma dimensão de deslocamento de contexto e de crítica institucional, aproximando-se de práticas que exploram o circuito fechado e a imagem de baixa resolução como linguagem.",
+        "Assim, o trabalho tensiona a identidade do artista — formado em pintura, mas inserido em um sistema burocrático — propondo uma reflexão irônica sobre o lugar da arte e do artista hoje. “In the CAGE” emerge como uma espécie de autorretrato expandido, onde vigilância, repetição e mediação tecnológica redefinem o gesto pictórico como captura e edição do real."
+      ]
+    },
+    "traces": {
+      "title": "Traces",
+      "caption": [
+        "Data: 2013",
+        "Série: 96 desenhos",
+        "Técnica: Desenho sobre papel, impressão digital sobre transparência, GPS",
+        "Dimensões: 29,7 x 21 cm (cada desenho)."
+      ],
+      "paragraphs": [
+        "A série propõe uma investigação poética sobre o conceito de traço como dispositivo central da arte contemporânea, articulando memória, corpo e território. “Traces” opera no campo do processo e da deriva urbana, aproximando-se de práticas situacionistas, onde o caminhar se torna gesto artístico e método de produção de sentido.",
+        "Ao longo de 96 dias, o artista ativa o olhar para o infraordinário, conceito desenvolvido por Georges Perec, que propõe uma atenção radical ao banal, ao que normalmente passa despercebido na vida cotidiana. Em vez de buscar o extraordinário, Perec sugere investigar aquilo que está sempre presente, mas raramente é percebido: gestos repetidos, paisagens ordinárias, ritmos urbanos. Nesse sentido, o trabalho se insere em uma prática de reeducação do olhar, onde o desenho funciona como ferramenta de desaceleração e de inscrição do cotidiano.",
+        "O desenho deixa de ser apenas representação para se tornar registro de experiência, evidenciando o tempo, o corpo em deslocamento e a relação sensível com o espaço urbano. A sobreposição entre o traçado manual e o percurso em GPS explicita uma tensão entre analógico e digital, real e virtual, instaurando uma lógica de camadas, arquivo e cartografia subjetiva.",
+        "Ao confrontar a cidade, o artista inscreve seu gesto na continuidade histórica do espaço urbano, produzindo uma espécie de arqueologia do presente. Cada traço se torna vestígio de uma experiência vivida, ao mesmo tempo singular e anônima, como a própria cidade.",
+        "Assim, “Traces” se configura como um conjunto de fragmentos, onde a relação entre memória e esquecimento se materializa. O que permanece não é a totalidade da experiência, mas seus resíduos: rastros, camadas e inscrições — evidências de uma prática que transforma o cotidiano em matéria sensível e reflexiva."
+      ]
     }
+  },
+  "work": {
+    "comingSoon": "Em breve",
+    "inPreparation": "Conteúdo em preparação.",
+    "backHome": "← Voltar para o início"
   }
 }
