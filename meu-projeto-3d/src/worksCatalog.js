@@ -16,6 +16,24 @@ const desenhosTraces = Array.from({ length: 95 }, (_, i) => {
     alt: `Traces - ${num} / 95`,
   };
 });
+const fotosImposition = Array.from({ length: 40 }, (_, i) => {
+  const num = i + 1;
+  return {
+    type: "image",
+    thumb: `/trabalhos/imposition/thumbs/imposition-${num}.webp`,
+    src: `/trabalhos/imposition/full/imposition-${num}.webp`,
+    alt: `Imposition - ${num} / 40`,
+  };
+});
+const fotosAffiches = Array.from({ length: 40 }, (_, i) => {
+  const num = i + 1;
+  return {
+    type: "image",
+    thumb: `/trabalhos/affiches/thumbs/affiches-${num}.webp`,
+    src: `/trabalhos/affiches/full/affiches-${num}.webp`,
+    alt: `Affichés - ${num} / 40`,
+  };
+});
 
 export const CATALOGO_TRABALHOS = {
   "lar-partido": {
@@ -48,12 +66,66 @@ export const CATALOGO_TRABALHOS = {
       },
     ],
   },
-  "traces": {
+  traces: {
     id: "item4",
     key: "traces",
     slug: "traces",
     orientation: "landscape",
     media: desenhosTraces,
+  },
+  chinaskee: {
+    id: "item5",
+    key: "chinaskee",
+    slug: "chinaskee",
+    media: [
+      {
+        type: "image",
+        src: "/trabalhos/chinaskee/chinaskee.webp",
+        size: "large",
+      },
+    ],
+    secondaryMedia: [
+      {
+        type: "vimeo",
+        vimeoId: "1252053188",
+        title: "Chinaskee PEREIRA DA SILVA",
+      },
+    ],
+  },
+  "rosa-dos-ventos": {
+    id: "item6",
+    key: "rosaDosVentos",
+    slug: "rosa-dos-ventos",
+    media: [
+      {
+        type: "model3d",
+      },
+    ],
+  },
+  "a-bras-ouverts": {
+    id: "item7",
+    key: "aBrasOuverts",
+    slug: "a-bras-ouverts",
+    media: [
+      {
+        type: "vimeo",
+        vimeoId: "1252894042",
+        title: "À bras ouverts",
+      },
+    ],
+  },
+  imposition: {
+    id: "item8",
+    key: "imposition",
+    slug: "imposition",
+    media: fotosImposition,
+  },
+  affiches: {
+    id: "item9",
+    key: "affiches",
+    slug: "affiches",
+    orientation: "square",
+    media: fotosAffiches,
   },
 };
 
@@ -64,10 +136,10 @@ export const LISTA_TRABALHOS = [
   { id: "item3", slug: "in-the-cage" },
   { id: "item4", slug: "traces" },
   { id: "item5", slug: "chinaskee" },
-  { id: "item6", slug: "a-bras-ouverts" },
-  { id: "item7", slug: "rosa-dos-ventos" },
-  { id: "item8", slug: "imposto-sobre-a-alma" },
-  { id: "item9", slug: "afixado" },
+  { id: "item6", slug: "rosa-dos-ventos" },
+  { id: "item7", slug: "a-bras-ouverts" },
+  { id: "item8", slug: "imposition" },
+  { id: "item9", slug: "affiches" },
   { id: "item10", slug: "metroville" },
   { id: "item11", slug: "ben-patterson" },
   { id: "item12", slug: "re-cycle" },

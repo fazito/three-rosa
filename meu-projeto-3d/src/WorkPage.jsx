@@ -4,6 +4,9 @@ import { useTranslation } from "react-i18next";
 import useEmblaCarousel from "embla-carousel-react";
 import { CATALOGO_TRABALHOS, LISTA_TRABALHOS } from "./worksCatalog";
 import "./WorkPage.scss";
+import { Canvas } from "@react-three/fiber";
+import { OrbitControls, Stage } from "@react-three/drei";
+import { Model } from "./Modelo";
 
 const BATCH_SIZE = 60;
 const COMPACT_THRESHOLD = 30;
@@ -131,9 +134,11 @@ function WorkPageContent({ slug }) {
 
         {/* 2. CAMPO VARIÁVEL DE MÍDIAS */}
         <div
-          className={`work-media-grid ${media.length === 1 ? 'count-1' : ''} ${
-            isCompactGrid ? 'compact-grid' : ''
-          } ${trabalho.orientation === 'landscape' ? 'landscape' : ''}`}
+          className={`work-media-grid ${media.length === 1 ? "count-1" : ""} ${
+            media[0]?.size === "large" ? "large-media" : ""
+          } ${isCompactGrid ? "compact-grid" : ""} ${
+            trabalho.orientation === "landscape" ? "landscape" : ""
+          } ${trabalho.orientation === "square" ? "square" : ""}`}
         >
           {visibleMedia.map((item, index) => (
             <div key={item.src || index} className="work-media-item">
@@ -145,10 +150,14 @@ function WorkPageContent({ slug }) {
                   loading="lazy"
                   decoding="async"
                 />
+              ) : item.type === "model3d" ? (
+                <Interactive3DViewer t={t} />
               ) : item.type === "vimeo" ? (
                 <div className="work-video-embed">
                   <iframe
-                    src={"https://player." + "vimeo.com" + "/video/" + item.vimeoId}
+                    src={
+                      "https://player." + "vimeo.com" + "/video/" + item.vimeoId
+                    }
                     title={item.title || title}
                     allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media"
                   />
@@ -180,6 +189,53 @@ function WorkPageContent({ slug }) {
             captionLines.map((line, i) => <p key={i}>{line}</p>)}
         </div>
 
+        {/* 3.5. MÍDIA SECUNDÁRIA (Ex: Vídeo abaixo da ficha técnica em Chinaskee) */}
+        {Array.isArray(trabalho.secondaryMedia) &&
+          trabalho.secondaryMedia.length > 0 && (
+            <div
+              className={`work-media-grid secondary-media ${
+                trabalho.secondaryMedia.length === 1 ? "count-1" : ""
+              }`}
+            >
+              {trabalho.secondaryMedia.map((item, index) => (
+                <div
+                  key={item.src || item.vimeoId || index}
+                  className="work-media-item"
+                >
+                  {item.type === "vimeo" ? (
+                    <div className="work-video-embed">
+                      <iframe
+                        src={
+                          "https://player." +
+                          "vimeo.com" +
+                          "/video/" +
+                          item.vimeoId
+                        }
+                        title={item.title || title}
+                        allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media"
+                      />
+                    </div>
+                  ) : item.type === "image" ? (
+                    <img
+                      src={item.thumb || item.src}
+                      alt={item.alt || `${title} - ${index + 1}`}
+                      onClick={() => abrirLightbox(item.src)}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  ) : (
+                    <video
+                      src={item.src}
+                      controls
+                      playsInline
+                      poster={item.poster}
+                    />
+                  )}
+                </div>
+              ))}
+            </div>
+          )}
+
         {/* 4. TEXTO SOBRE O TRABALHO */}
         <div className="work-text">
           {Array.isArray(paragraphs) &&
@@ -197,6 +253,69 @@ function WorkPageContent({ slug }) {
         />
       )}
     </main>
+  );
+}
+
+// Visualizador 3D com ativação de zoom sob demanda para não travar o scroll da página
+function Interactive3DViewer({ t }) {
+  const [zoomActive, setZoomActive] = useState(false);
+  const containerRef = useRef(null);
+
+  useEffect(() => {
+    const handleOutsideClick = (e) => {
+      if (containerRef.current && !containerRef.current.contains(e.target)) {
+        setZoomActive(false);
+      }
+    };
+    const handleKeyDown = (e) => {
+      if (e.key === "Escape") setZoomActive(false);
+    };
+
+    document.addEventListener("pointerdown", handleOutsideClick);
+    window.addEventListener("keydown", handleKeyDown);
+    return () => {
+      document.removeEventListener("pointerdown", handleOutsideClick);
+      window.removeEventListener("keydown", handleKeyDown);
+    };
+  }, []);
+
+  return (
+    <div ref={containerRef} className="work-model-3d-wrapper">
+      <div
+        className={`work-model-3d ${zoomActive ? "zoom-active" : ""}`}
+        onPointerDown={() => setZoomActive(true)}
+      >
+        <Canvas camera={{ position: [3, 0, 0.5], fov: 50 }}>
+          <Stage environment="city" intensity={0.6} adjustCamera={false}>
+            <Model scale={1.5} />
+          </Stage>
+          <OrbitControls
+            makeDefault
+            target={[0, 0, 0]}
+            enableDamping
+            enableZoom={zoomActive}
+            enablePan={false}
+            minDistance={0.5}
+            maxDistance={10}
+          />
+        </Canvas>
+      </div>
+
+      <div className="model-zoom-hint-bar">
+        <button
+          type="button"
+          className="model-zoom-hint"
+          onClick={() => setZoomActive((prev) => !prev)}
+        >
+          {zoomActive
+            ? t(
+                "work.zoomActive",
+                "Zoom ativo (clique fora para rolar a página)",
+              )
+            : t("work.zoomEnable", "Clique na obra para ativar zoom")}
+        </button>
+      </div>
+    </div>
   );
 }
 

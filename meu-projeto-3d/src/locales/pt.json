@@ -11,10 +11,10 @@
       "item3": "In the Cage",
       "item4": "Traces",
       "item5": "Chinaskee",
-      "item6": "A bras ouverts",
-      "item7": "Rosa dos Ventos",
-      "item8": "Imposto sobre a Alma",
-      "item9": "Afixado",
+      "item6": "Rosa dos Ventos",
+      "item7": "A bras ouverts",
+      "item8": "Imposition",
+      "item9": "Affichés",
       "item10": "Metroville",
       "item11": "Ben Patterson",
       "item12": "RE-cycle",
@@ -88,6 +88,75 @@
         "O desenho deixa de ser apenas representação para se tornar registro de experiência, evidenciando o tempo, o corpo em deslocamento e a relação sensível com o espaço urbano. A sobreposição entre o traçado manual e o percurso em GPS explicita uma tensão entre analógico e digital, real e virtual, instaurando uma lógica de camadas, arquivo e cartografia subjetiva.",
         "Ao confrontar a cidade, o artista inscreve seu gesto na continuidade histórica do espaço urbano, produzindo uma espécie de arqueologia do presente. Cada traço se torna vestígio de uma experiência vivida, ao mesmo tempo singular e anônima, como a própria cidade.",
         "Assim, “Traces” se configura como um conjunto de fragmentos, onde a relação entre memória e esquecimento se materializa. O que permanece não é a totalidade da experiência, mas seus resíduos: rastros, camadas e inscrições — evidências de uma prática que transforma o cotidiano em matéria sensível e reflexiva."
+      ]
+    },
+    "chinaskee": {
+      "title": "Chinaskee PEREIRA DA SILVA",
+      "caption": [
+        "Data: 2003/2023",
+        "Dispositivo: Projeção sobre tela de pintura em branco e pintura.",
+        "Técnica: Vídeo colorido, silencioso, 9min 36s, loop. Acrílica sobre compensado de madeira recortada.",
+        "Dimensões: Tela de projeção - 140 X 105 cm - Pintura",
+        "Especificações técnicas de montagem: A pintura será suspensa por fios de nylon e posicionada ao lado da projeção."
+      ],
+      "paragraphs": [
+        "“Chinaskee” pode ser entendido como uma operação de deslocamento e expansão da pintura no campo da arte contemporânea. Inicialmente concebida como pintura em suporte tradicional (madeira), a obra rompe com a lógica do quadro ao eliminar o fundo e afirmar a figura como objeto, aproximando-se de uma dimensão híbrida entre pintura e escultura.",
+        "A incompletude da peça ativa uma poética do processo e do inacabado, onde o acaso e a contingência tornam-se motores criativos. Ao ser retirada do espaço institucional e inserida no cotidiano, a obra passa por uma descontextualização, transformando-se em dispositivo móvel de experimentação.",
+        "Chinaskee assume uma dimensão de persona artística, operando como mediador entre realidade e ficção. Sua circulação por diferentes contextos — bares, viagens, eventos — inscreve o trabalho em uma lógica de arte relacional e de performatividade, onde a obra se constrói na interação com o mundo.",
+        "O registro fotográfico dessas experiências desloca ainda mais o estatuto da pintura, inserindo-a em um campo intermidiático, entre imagem fixa e narrativa, objeto e documento. Assim, Chinaskee existe como uma prática de errância e mobilidade, tensionando fronteiras entre linguagens e propondo uma pintura expandida que se realiza na vida."
+      ]
+    },
+    "rosaDosVentos": {
+      "title": "Rosa dos Ventos",
+      "caption": [
+        "Data: 2012",
+        "Técnica: Acrílica sobre madeira",
+        "Dimensões: 180 x 180 x 180 cm"
+      ],
+      "paragraphs": [
+        "Rosa dos Ventos não aponta apenas direções — ela hesita, desvia, reaprende o gesto de orientar. Suspensa por um fio quase invisível, a forma flutua como se o próprio ar fosse cúmplice do equilíbrio. Não há chão fixo, apenas a tensão delicada entre o peso dos fragmentos e a leveza do que os sustenta.",
+        "Os braços, esfolados, desvelados até o limite da carne, deixam de ser instrumentos de ação para se tornarem vetores. Já não tocam, não abraçam, não seguram — indicam. Cada músculo exposto parece tensionar um rumo possível, como se o corpo, ao se fragmentar, encontrasse novas maneiras de dizer “por aqui”. A anatomia deixa de ser íntima e passa a ser cartográfica.",
+        "A pintura acrílica sobre madeira guarda a memória do gesto, das camadas, da insistência da mão que constrói enquanto revela. Há algo de preciso e, ao mesmo tempo, de instável: como se cada direção proposta fosse também uma dúvida. Norte, sul, leste, oeste — ou aquilo que escapa entre eles.",
+        "Mostrar caminhos, aqui, não é oferecer certezas. É suspender o instante da escolha. É fazer do corpo um instrumento de orientação que não se impõe, mas sugere; que não guia, mas convida. Na Rosa dos Ventos, perder-se talvez seja o primeiro passo para realmente ver para onde ir."
+      ]
+    },
+    "aBrasOuverts": {
+      "title": "À bras ouverts",
+      "caption": [
+        "Data: 2011",
+        "Técnica: Vídeo performance (acrílica sobre madeirite recortado, caminhada urbana)",
+        "Duração: 16'47\"",
+        "Formato: MPEG-4 Video, 1280 × 720 px, áudio Linear PCM."
+      ],
+      "paragraphs": [
+        "« La pensée a des ailes. Nul ne peut arrêter son envol. » — Averroes",
+        "Sob o pulso apressado da metrópole, os corpos costumam cruzar o espaço em linha reta, encolhidos contra o vento e contra o relógio. Onde Chronos exige urgência e economia de gestos, a cidade torna-se apenas passagem — um intervalo entre um ponto e outro.",
+        "Em À bras ouverts, uma fenda se abre nesse fluxo. De costas para a câmera, atravessando o asfalto úmido e espelhado, uma figura caminha sem destino certo, sustentando sobre as costas uma envergadura rígida: dois braços vermelhos, pintados em acrílica sobre madeirite recortado, estendidos em direção ao que passa.",
+        "O passo é lento, quase suspenso. Ao carregar essa extensão pictórica pelo espaço público, a caminhada deixa de ser deslocamento para tornar-se escultura em trânsito e território de contemplação. Entre o peso da madeira e a leveza da deriva, o gesto permanece em aberto: uma silhueta que dilata o espaço ao redor, recusa a pressa e oferece ao ritmo indiferente da rua uma pausa silenciosa."
+      ]
+    },
+    "imposition": {
+      "title": "Imposition",
+      "caption": [
+        "Data: 2011/2026",
+        "Série: 40 Fotografias coloridas",
+        "Dimensões: 25 x 34 cm (cada foto)."
+      ],
+      "paragraphs": [
+        "A série investiga as janelas cegas de Paris — vãos emparedados que atravessam as fachadas como marcas silenciosas do antigo imposto francês sobre portas e janelas. Ao transformar a passagem de luz e ar em matéria tributável no final do século XVIII, a lei levou proprietários a selar com pedra suas próprias aberturas, convertendo um cálculo fiscal em um gesto arquitetônico de defesa e censura.",
+        "Como num sonho que insiste em falar por meias-palavras, esses edifícios preservam a moldura e a sacada de ferro enquanto fecham as pálpebras diante da rua. O muro opaco guarda em segredo tudo o que permanece adormecido do lado de dentro, deixando escapar apenas uma fresta mínima de luz — um vestígio silencioso daquilo que habita por trás da pedra."
+      ]
+    },
+    "affiches": {
+      "title": "Affichés",
+      "caption": [
+        "Data: 2011/2026",
+        "Série: 40 Fotografias coloridas",
+        "Dimensões: variadas."
+      ],
+      "paragraphs": [
+        "A série registra as antigas inscrições Défense d'afficher — Loi du 29 juillet 1881 gravadas na pedra e no metal das fachadas de Paris. Celebrada pela história como o grande marco da liberdade de imprensa na França, a lei revela nas paredes da cidade o seu próprio paradoxo: ao mesmo tempo em que consagrava o direito de publicar, interditava os muros públicos onde os jornais eram colados. Em uma urbe marcada pelo analfabetismo, esses cartazes funcionavam como praças de escuta e leitura compartilhada, alimentando a palavra coletiva que inflamou insurreições como a Comuna.",
+        "Ao proibir o papel na parede sob o pretexto da ordem urbana, o poder empurrou a notícia para o jornal dobrado nas mãos — o primeiro instrumento de individualização da leitura, precursor silencioso das telas de bolso de hoje. Onde antes havia o encontro e o murmúrio da multidão diante da esquina, restaram as placas oxidadas, a pedra limpa e a solidão de cada olhar recolhido em si mesmo."
       ]
     }
   },

@@ -11,10 +11,10 @@
       "item3": "In the Cage",
       "item4": "Traces",
       "item5": "Chinaskee",
-      "item6": "A bras ouverts",
-      "item7": "Rosa dos Ventos",
-      "item8": "Imposto sobre a Alma",
-      "item9": "Afixado",
+      "item6": "Rosa dos Ventos",
+      "item7": "A bras ouverts",
+      "item8": "Imposition",
+      "item9": "Affichés",
       "item10": "Metroville",
       "item11": "Ben Patterson Performance",
       "item12": "RE-cycle",
@@ -74,7 +74,7 @@
         "Thus, the work creates tension around the artist's identity—trained in painting, yet embedded within a bureaucratic system—proposing an ironic reflection on the place of art and the artist today. “In the CAGE” emerges as a kind of expanded self-portrait, where surveillance, repetition, and technological mediation redefine the pictorial gesture as the capture and editing of the real."
       ]
     },
-        "traces": {
+    "traces": {
       "title": "Traces",
       "caption": [
         "Date: 2013",
@@ -89,8 +89,76 @@
         "In confronting the city, the artist inscribes his gesture within the historical continuity of urban space, producing a kind of archaeology of the present. Each trace becomes the vestige of a lived experience—at once singular and anonymous, much like the city itself.",
         "Thus, “Traces” takes shape as an assemblage of fragments, where the relationship between memory and forgetting is materialized. What remains is not the totality of the experience, but its residues: tracks, layers, and inscriptions—evidence of a practice that transforms the everyday into sensitive and reflective matter."
       ]
+    },
+    "chinaskee": {
+      "title": "Chinaskee PEREIRA DA SILVA",
+      "caption": [
+        "Date: 2003/2023",
+        "Device: Projection onto blank painting canvas and painting.",
+        "Technique: Color video, silent, 9min 36s, loop. Acrylic on cut plywood.",
+        "Dimensions: Projection screen - 140 X 105 cm - Painting",
+        "Technical installation specifications: The painting will be suspended by nylon threads and positioned next to the projection."
+      ],
+      "paragraphs": [
+        "“Chinaskee” can be understood as an operation of displacement and expansion of painting within the field of contemporary art. Initially conceived as a painting on a traditional support (wood), the work breaks away from the logic of the picture frame by eliminating the background and asserting the figure as an object, approaching a hybrid dimension between painting and sculpture.",
+        "The incompleteness of the piece activates a poetics of process and the unfinished, where chance and contingency become creative engines. Removed from the institutional space and inserted into everyday life, the work undergoes a decontextualization, transforming into a mobile device for experimentation.",
+        "Chinaskee takes on the dimension of an artistic persona, operating as a mediator between reality and fiction. Its circulation across different contexts—bars, travels, events—inscribes the work within a logic of relational art and performativity, where the piece is constructed through interaction with the world.",
+        "The photographic documentation of these experiences further shifts the status of painting, placing it within an intermedial field, between still image and narrative, object and document. Thus, Chinaskee exists as a practice of wandering and mobility, testing the boundaries between languages and proposing an expanded painting that fulfills itself in life."
+      ]
+    },
+    "rosaDosVentos": {
+      "title": "Compass Rose",
+      "caption": [
+        "Date: 2012",
+        "Technique: Acrylic on wood",
+        "Dimensions: 180 x 180 x 180 cm"
+      ],
+      "paragraphs": [
+        "Compass Rose does not merely point out directions—it hesitates, swerves, and relearns the gesture of orienting. Suspended by a nearly invisible thread, the form floats as if the air itself were an accomplice to its balance. There is no fixed ground, only the delicate tension between the weight of the fragments and the lightness of what sustains them.",
+        "The arms, flayed, unveiled to the very limit of the flesh, cease to be instruments of action and become vectors. They no longer touch, embrace, or hold—they indicate. Each exposed muscle seems to strain toward a possible course, as if the body, in fragmenting, were finding new ways to say “this way.” Anatomy ceases to be intimate and becomes cartographic.",
+        "The acrylic paint on wood preserves the memory of the gesture, the layers, the insistence of the hand that builds while revealing. There is something precise and, at the same time, unstable: as if every proposed direction were also a doubt. North, south, east, west—or whatever slips between them.",
+        "Showing paths, here, is not about offering certainties. It is about suspending the moment of choice. It is about turning the body into an instrument of orientation that does not impose, but suggests; that does not guide, but invites. In Compass Rose, getting lost may well be the first step toward truly seeing where to go."
+      ]
+    },
+    "aBrasOuverts": {
+      "title": "À bras ouverts",
+      "caption": [
+        "Date: 2011",
+        "Technique: Video performance (acrylic on cut plywood, urban walk)",
+        "Duration: 16'47\"",
+        "Format: MPEG-4 Video, 1280 × 720 px, Linear PCM audio."
+      ],
+      "paragraphs": [
+        "« La pensée a des ailes. Nul ne peut arrêter son envol. » — Averroes",
+        "Beneath the hurried pulse of the metropolis, bodies usually cut across space in a straight line, hunched against the wind and the clock. Where Chronos demands urgency and economy of gesture, the city becomes mere passage—an interval between one point and another.",
+        "In À bras ouverts, a fissure opens within this flow. With its back to the camera, crossing the damp, mirrored asphalt, a figure walks without a fixed destination, bearing a rigid wingspan upon its back: two red arms, painted in acrylic on cut plywood, outstretched toward whatever passes by.",
+        "The pace is slow, almost suspended. By carrying this pictorial extension through public space, the walk ceases to be mere transit and becomes a sculpture in motion and a territory for contemplation. Between the weight of the wood and the lightness of the drift, the gesture remains open: a silhouette that expands the surrounding space, refuses haste, and offers the indifferent rhythm of the street a silent pause."
+      ]
+    },
+    "imposition": {
+      "title": "Imposition",
+      "caption": [
+        "Date: 2011/2026",
+        "Series: 40 color photographs",
+        "Dimensions: 25 x 34 cm (each photo)."
+      ],
+      "paragraphs": [
+        "The series investigates the blind windows of Paris—bricked-up openings that cut across facades as silent marks of the former French tax on doors and windows. By turning the passage of light and air into taxable matter at the end of the 18th century, the law led property owners to seal their own openings with stone, converting a fiscal calculation into an architectural gesture of defense and censorship.",
+        "As in a dream that insists on speaking in half-words, these buildings preserve the frame and wrought-iron balcony while closing their eyelids to the street. The opaque wall keeps secret everything that lies dormant inside, letting slip only a minimal slit of light—a silent vestige of what dwells behind the stone."
+      ]
+    },
+    "affiches": {
+      "title": "Affichés",
+      "caption": [
+        "Date: 2011/2026",
+        "Series: 40 color photographs",
+        "Dimensions: variable."
+      ],
+      "paragraphs": [
+        "The series documents the old inscriptions “Défense d'afficher — Loi du 29 juillet 1881” engraved in the stone and metal of Parisian facades. Celebrated by history as the great milestone of freedom of the press in France, the law reveals its own paradox on the city's walls: while enshrining the right to publish, it prohibited posting on the public walls where newspapers were pasted. In a metropolis marked by illiteracy, these posters functioned as squares for listening and shared reading, fueling the collective voice that ignited insurrections such as the Commune.",
+        "By banning paper from the walls under the pretext of urban order, authority pushed the news into the folded newspaper held in the hands—the first instrument of individualized reading, a silent precursor to today's pocket screens. Where once there was gathering and the murmur of the crowd on the street corner, all that remains are oxidized plaques, bare stone, and the solitude of each gaze turned inward."
+      ]
     }
-
   },
   "work": {
     "comingSoon": "Coming soon",
