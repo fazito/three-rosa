@@ -17,11 +17,11 @@
       "item9": "Affichés",
       "item10": "Metroville",
       "item11": "Ben Patterson Performance",
-      "item12": "RE-cycle",
+      "item12": "(Re)cycle",
       "item13": "Une montagne qui dort",
-      "item14": "Interior sem Fronteiras",
+      "item14": "Intérieur sans frontières",
       "item15": "Charogne",
-      "item16": "Keep walking"
+      "item16": "Just Walk"
     }
   },
   "hero": {
@@ -158,11 +158,83 @@
         "La série répertorie les anciennes inscriptions « Défense d'afficher — Loi du 29 juillet 1881 » gravées dans la pierre et le métal des façades de Paris. Célébrée par l'histoire comme le grand jalon de la liberté de la presse en France, la loi révèle sur les murs de la ville son propre paradoxe : tout en consacrant le droit de publier, elle interdisait les murs publics où les journaux étaient placardés. Dans une métropole marquée par l'analphabétisme, ces affiches fonctionnaient comme des places d'écoute et de lecture partagée, nourrissant la parole collective qui a enflammé des insurrections telles que la Commune.",
         "En bannissant le papier des murs sous prétexte d'ordre urbain, le pouvoir a repoussé l'information vers le journal plié entre les mains — premier instrument d'individualisation de la lecture, précurseur silencieux des écrans de poche d'aujourd'hui. Là où régnaient autrefois la rencontre et le murmure de la foule au coin de la rue, il ne reste que les plaques oxydées, la pierre nue et la solitude de chaque regard replié sur lui-même."
       ]
+    },
+    "metroville": {
+      "title": "Metroville",
+      "caption": [
+        "Date : 2014",
+        "Série : 5 photographies",
+        "Dimensions : variables."
+      ],
+      "paragraphs": [
+        "L'œuvre érige cinq édifices étagés dont les niveaux se superposent telle une ville-ruche en coupe, où le transit souterrain et l'abri domestique se fondent sur une même façade. Dans ces compartiments denses et répétitifs, des corps inertes attendent le passage du prochain train — fatigués, épuisés, vidés de vie et de pathos, réduits à la condition de corps-machines qui parcourent sans liberté le circuit fermé entre le travail, le déplacement et le repos minimal de chaque cellule.",
+        "Telle une construction qui s'élève et recule en gradins rigides, la composition met en scène la lutte silencieuse de ces corps contre Chronos, le temps implacable qui mesure, accélère et consume tout. Entre lettres éparses, passages étroits et baies qui ne font que refléter d'autres baies, la métropole se révèle comme une horloge monumentale où l'existence palpite, captive du rythme incessant de ses propres engrenages."
+      ]
+    },
+    "reCycle": {
+      "title": "(Re)Cycle",
+      "caption": [
+        "Date : 2010",
+        "Technique : Dessin et technique mixte sur photographie",
+        "Format : Livre d’« Artiste » — 37,7 x 27,9 cm — 142 p."
+      ],
+      "paragraphs": [
+        "À partir d'un livre de portraits photographiques d'artistes du XXe siècle (Close-up Novarro) acquis chez un bouquiniste, ce travail opère un détournement situationniste — s'appropriant une œuvre existante pour en subvertir le sens originel et retourner son propre langage contre le système qui l'a produite. En intervenant directement sur le catalogue, le projet met en évidence la manière dont l'échelle exagérée du livre et l'isolement du gros plan extraient l'artiste de son contexte social et historique, transformant son visage en fétiche et en marque publicitaire sous la logique du Spectacle.",
+        "Cette domination des images reflète l'hégémonie patriarcale du marché : le catalogue est composé majoritairement d'artistes hommes et européens, ne comptant que trois femmes et très peu de noms hors d'Europe. En sabotant cet engrenage, l'œuvre génère un (re)cycle tant du matériau mis au rebut que des discours de l'industrie culturelle, dissolvant le culte des idoles pour restituer à l'image un nouveau message politique."
+      ]
+    },
+    "uneMontagneQuiDort": {
+      "title": "Une montagne qui dort",
+      "caption": [
+        "Vidéo couleur, stéréo, 3min41 (en boucle), Paris, Hydra, 2010"
+      ],
+      "paragraphs": [
+        "Inspirée du roman Un homme qui dort de Georges Perec, la vidéo rapproche en plans parallèles la chute lente d'une goutte d'eau, un corps allongé en suspension et la silhouette lointaine d'une montagne. À côté de l'image, un trait sombre se dessine seul sur le blanc, sans la main visible qui le guide, contournant peu à peu les limites du corps puis le relief qui repose à l'horizon.",
+        "Entre l'immobilité humaine et la masse silencieuse du paysage, l'œuvre interroge le passage du temps et l'état d'indifférence face au monde. La ligne qui naît du vide unit l'intime au géologique, révélant dans le rythme minimal du goutte-à-goutte et du paysage fragmenté la durée même d'une existence suspendue."
+      ]
+    },
+    "interiorSemFronteiras": {
+      "title": "Intérieur sans frontières",
+      "caption": [
+        "Date : 2004",
+        "Technique : Acrylique sur bois, miroirs et valise"
+      ],
+      "paragraphs": [
+        "Produit à l'origine pour l'exposition Uma viagem de 450 anos au SESC Pompéia (São Paulo, 2004), cet autoportrait occupe l'intérieur d'une valise revêtue de miroirs qui dissolvent les limites physiques de l'objet, démultipliant le visage et ouvrant l'espace confiné vers un horizon sans fin. En dialogue avec la formation de São Paulo — métropole façonnée par le flux continu des migrations —, la valise devient à la fois une archive portative de déplacements collectifs et l'abri intime de celui qui porte sa propre maison d'un territoire à l'autre.",
+        "Reflété sous de multiples angles et interstices, le portrait met en scène la condition hybride forgée au fil de deux décennies loin du Brésil : un sujet en traversée permanente, qui ne tient plus tout entier ni dans l'identité brésilienne ni dans l'identité française. Entre le reflet infini et le rebord étroit du bagage, l'œuvre transforme l'errance en lieu d'appartenance, où l'intérieur se dilate précisément parce qu'il ne reconnaît aucune frontière."
+      ]
+    },
+    "charogne": {
+      "title": "Charogne",
+      "caption": [
+        "Date : 2006",
+        "Technique : Acrylique sur contreplaqué découpé et xylographie",
+        "Dimensions : variables."
+      ],
+      "paragraphs": [
+        "Inspirée du poème Une Charogne de Charles Baudelaire, l'installation suspend dans l'espace des fragments anatomiques découpés — bras écorchés, jambes, têtes et silhouettes noires qui flottent telles des pièces scientifiquement disséquées. Nées d'une même origine matérielle, la peinture sur bois et la xylographie imprimée sur papier — lui-même extrait du bois — prolongent le geste manuel en deux temps complémentaires : tandis que le pinceau bâtit la chair par strates, la gouge creuse la matrice et transfère son empreinte sur la fibre de la feuille, faisant du geste même une dissection sensible de la matière. En déambulant parmi ces plans suspendus, le visiteur active une dimension temporelle où les membres se superposent et recomposent de nouveaux personnages à chaque angle, dans un silence où la vie et la mort s'effleurent sans cri.",
+        "En dialogue transversal avec le « corps sans organes » d'Antonin Artaud, l'œuvre refuse la totalité idéalisée de l'image contemporaine pour creuser la limite du fini et accueillir les restes que la norme rejette. Tout comme dans les vers de Baudelaire, qui ne renoncent pas à une beauté excentrique même face à la décomposition, la continuité entre le bois peint, la matrice gravée et le papier expose entrailles et muscles à l'état brut — nous rappelant, avec une froideur poétique, que derrière toute représentation nous sommes aussi matière, fibre et carcasse."
+      ]
+    },
+    "justWalk": {
+      "title": "Just Walk",
+      "caption": [
+        "Date : 2005",
+        "Technique : Vidéo en boucle, animation en gravure sur métal et animation numérique",
+        "Durée : 1min 36s (en boucle)"
+      ],
+      "paragraphs": [
+        "Née de la rencontre entre le geste ancestral de la gravure sur métal (eau-forte) et l'animation numérique, l'œuvre construit une métaphore visuelle sur le sujet contemporain et son affrontement incessant avec le temps. Entre le sillon lentement mordu dans la plaque et le flux accéléré de l'image en mouvement, une figure avance d'une marche continue — faisant écho aux corps-machines épuisés de Metroville face à Chronos, mais réduits désormais au pur acte de marcher sans répit ni destination.",
+        "Tout comme la ligne qui se dessine dans l'immobilité suspendue d'Une montagne qui dort, le pas répétitif révèle la durée d'une existence captive du propre engrenage du déplacement. En mettant en tension le temps lent de la matière gravée et la cadence mécanique de l'écran, l'animation transforme la simple marche en un portrait silencieux de la hâte moderne : nous avançons sans relâche, uniquement pour demeurer au même endroit."
+      ]
     }
   },
   "work": {
     "comingSoon": "Bientôt",
     "inPreparation": "Contenu en préparation.",
     "backHome": "← Retour à l'accueil"
+  },
+  "common": {
+    "scrollToTop": "Haut de page"
   }
 }

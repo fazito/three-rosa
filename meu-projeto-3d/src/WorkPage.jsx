@@ -138,7 +138,8 @@ function WorkPageContent({ slug }) {
             media[0]?.size === "large" ? "large-media" : ""
           } ${isCompactGrid ? "compact-grid" : ""} ${
             trabalho.orientation === "landscape" ? "landscape" : ""
-          } ${trabalho.orientation === "square" ? "square" : ""}`}
+          } ${trabalho.orientation === "square" ? "square" : ""}
+          ${trabalho.layout ? `layout-${trabalho.layout}` : ""}`}
         >
           {visibleMedia.map((item, index) => (
             <div key={item.src || index} className="work-media-item">

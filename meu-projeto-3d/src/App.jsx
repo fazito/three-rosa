@@ -7,6 +7,7 @@ import { Model } from "./Modelo";
 import { Navbar } from "./Navbar";
 import { WorkPage } from "./WorkPage";
 import "./App.scss";
+import { ScrollToTopButton } from './ScrollToTopButton';
 
 // Garante que qualquer mudança de URL abra exatamente no topo (Desktop e Mobile)
 function ScrollToTop() {
@@ -85,6 +86,7 @@ function App() {
   return (
     <div className="app-container">
       <ScrollToTop />
+       <ScrollToTopButton />
       {/* Menu fixo em todas as rotas */}
       <Navbar />
 

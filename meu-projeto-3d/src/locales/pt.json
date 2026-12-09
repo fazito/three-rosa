@@ -17,11 +17,11 @@
       "item9": "Affichés",
       "item10": "Metroville",
       "item11": "Ben Patterson",
-      "item12": "RE-cycle",
+      "item12": "(Re)Ciclo",
       "item13": "Une montagne qui dort",
       "item14": "Interior sem Fronteiras",
       "item15": "Charogne",
-      "item16": "Keep walking"
+      "item16": "Just Walk"
     }
   },
   "hero": {
@@ -158,11 +158,83 @@
         "A série registra as antigas inscrições Défense d'afficher — Loi du 29 juillet 1881 gravadas na pedra e no metal das fachadas de Paris. Celebrada pela história como o grande marco da liberdade de imprensa na França, a lei revela nas paredes da cidade o seu próprio paradoxo: ao mesmo tempo em que consagrava o direito de publicar, interditava os muros públicos onde os jornais eram colados. Em uma urbe marcada pelo analfabetismo, esses cartazes funcionavam como praças de escuta e leitura compartilhada, alimentando a palavra coletiva que inflamou insurreições como a Comuna.",
         "Ao proibir o papel na parede sob o pretexto da ordem urbana, o poder empurrou a notícia para o jornal dobrado nas mãos — o primeiro instrumento de individualização da leitura, precursor silencioso das telas de bolso de hoje. Onde antes havia o encontro e o murmúrio da multidão diante da esquina, restaram as placas oxidadas, a pedra limpa e a solidão de cada olhar recolhido em si mesmo."
       ]
+    },
+    "metroville": {
+      "title": "Metroville",
+      "caption": [
+        "Data: 2014",
+        "Série: 5 fotografias",
+        "Dimensões: variadas."
+      ],
+      "paragraphs": [
+        "A obra ergue cinco edifícios escalonados cujos andares se sobrepõem como uma cidade-colmeia em corte, onde o trânsito subterrâneo e o abrigo doméstico se fundem na mesma fachada. Nesses compartimentos densos e repetitivos, corpos inertes aguardam a passagem do próximo trem — cansados, exauridos, esvaziados de vida e de pathos, reduzidos à condição de corpos-máquina que percorrem sem liberdade o circuito fechado entre o trabalho, o deslocamento e o repouso mínimo de cada cela.",
+        "Como uma construção que sobe e recua em degraus rígidos, a composição encena a luta silenciosa desses corpos contra Chronos, o tempo implacável que tudo mede, acelera e consome. Entre letras soltas, passagens estreitas e vãos que apenas espelham outros vãos, a metrópole revela-se um relógio monumental onde a existência pulsa presa ao ritmo incessante de suas próprias engrenagens."
+      ]
+    },
+    "reCycle": {
+      "title": "(Re)Ciclo",
+      "caption": [
+        "Data: 2010",
+        "Técnica: Desenho e técnica mista sobre fotografia",
+        "Formato: Livro de “Artista” — 37,7 x 27,9 cm — 142 p."
+      ],
+      "paragraphs": [
+        "A partir de um livro de retratos fotográficos de artistas do século XX (Close-up Novarro) adquirido em um sebo, este trabalho realiza um desvio situacionista (détournement) — apropriando-se de uma obra existente para subverter seu sentido original e voltar sua própria linguagem contra o sistema que a produziu. Ao intervir diretamente no catálogo, o projeto evidencia como a escala exagerada do livro e o isolamento do plano fechado retiram o artista de seu contexto social e histórico, transformando seu rosto em fetiche e marca publicitária sob a lógica do Espetáculo.",
+        "Esse domínio das imagens reflete a hegemonia patriarcal do mercado: o catálogo é composto majoritariamente por artistas homens e europeus, contando com a presença de apenas três mulheres e pouquíssimos nomes de fora da Europa. Ao sabotar essa engrenagem, a obra gera um (re)ciclo tanto do material descartado quanto dos discursos da indústria cultural, dissolvendo o culto aos ídolos para devolver à imagem uma nova mensagem política."
+      ]
+    },
+    "uneMontagneQuiDort": {
+      "title": "Une montagne qui dort",
+      "caption": [
+        "Vídeo colorido, estéreo, 3min41 (em loop), Paris, Hydra, 2010"
+      ],
+      "paragraphs": [
+        "Inspirado no romance Un homme qui dort, de Georges Perec, o vídeo aproxima em planos paralelos a queda lenta de uma gota d'água, um corpo deitado em suspensão e a silhueta distante de uma montanha. Ao lado da imagem, um traço escuro desenha-se sozinho sobre o branco, sem a mão visível de quem o conduz, contornando pouco a pouco os limites do corpo e, em seguida, o relevo que repousa no horizonte.",
+        "Entre a imobilidade humana e a massa silenciosa da paisagem, a obra interroga a passagem do tempo e o estado de indiferença diante do mundo. A linha que nasce do vazio une o íntimo ao geológico, revelando no ritmo mínimo do gotejar e da paisagem fragmentada a própria duração de uma existência suspensa."
+      ]
+    },
+    "interiorSemFronteiras": {
+      "title": "Interior sem fronteiras",
+      "caption": [
+        "Data: 2004",
+        "Técnica: Acrílica sobre madeira, espelhos e mala"
+      ],
+      "paragraphs": [
+        "Produzido originalmente para a exposição Uma viagem de 450 anos, no SESC Pompéia (São Paulo, 2004), este autorretrato ocupa o interior de uma mala de viagem revestida por espelhos que dissolvem os limites físicos do objeto, multiplicando o rosto e abrindo o espaço confinado para um horizonte sem fim. Em diálogo com a formação de São Paulo — metrópole moldada pelo fluxo contínuo de migrações —, a mala torna-se tanto um arquivo portátil de deslocamentos coletivos quanto o abrigo íntimo de quem carrega a própria casa entre territórios.",
+        "Refletido em múltiplos ângulos e frestas, o retrato encena a condição híbrida forjada ao longo de duas décadas longe do Brasil: um sujeito em travessia permanente, que já não cabe por inteiro na identidade brasileira nem na francesa. Entre o reflexo infinito e a borda estreita da bagagem, a obra transforma a errância em lugar de pertencimento, onde o interior expande-se justamente por não reconhecer fronteiras."
+      ]
+    },
+    "charogne": {
+      "title": "Charogne",
+      "caption": [
+        "Data: 2006",
+        "Técnica: Acrílica sobre madeirite recortado e Xilogravura",
+        "Dimensões: variáveis."
+      ],
+      "paragraphs": [
+        "Inspirada no poema Une Charogne, de Charles Baudelaire, a instalação suspende no espaço fragmentos anatômicos recortados — braços esfolados, pernas, cabeças e silhuetas negras que flutuam como peças cientificamente dissecadas. Nascidas de uma mesma origem material, a pintura sobre madeira e a xilogravura impressa em papel — ele próprio extrato da madeira — prolongam o gesto manual em dois tempos complementares: enquanto o pincel constrói a carne em camadas, a goiva sulca a matriz e transfere sua marca para a fibra da folha, fazendo do próprio fazer uma dissecação sensível da matéria. Ao caminhar por entre esses planos suspensos, o visitante ativa uma dimensão temporal em que os membros se sobrepõem e recompõem novos personagens a cada ângulo, num silêncio onde vida e morte roçam-se sem grito.",
+        "Em diálogo transversal com o \"corpo sem órgãos\" de Antonin Artaud, a obra recusa a totalidade idealizada da imagem contemporânea para escavar o limite do finito e acolher os restos que a norma rejeita. Assim como nos versos de Baudelaire, que não abdicam de uma beleza excêntrica mesmo diante da decomposição, a continuidade entre a madeira pintada, a matriz gravada e a papel expõe entranhas e músculos em estado bruto — lembrando-nos, com frieza poética, que por trás de toda representação também somos matéria, fibra e carcaça."
+      ]
+    },
+    "justWalk": {
+      "title": "Just Walk",
+      "caption": [
+        "Data: 2005",
+        "Técnica: Vídeo em loop, animação em gravura em metal e animação digital",
+        "Duração: 1min 36s (loop)"
+      ],
+      "paragraphs": [
+        "Nascida do encontro entre o gesto ancestral da gravura em metal (etching) e a animação digital, a obra constrói uma metáfora visual sobre o sujeito contemporâneo e seu embate incessante com o tempo. Entre o sulco lento corroído na chapa e o fluxo acelerado da imagem em movimento, uma figura avança em marcha contínua — ecoando os corpos-máquina exaustos de Metroville diante de Chronos, mas agora reduzidos ao puro ato de caminhar sem descanso nem destino.",
+        "Assim como a linha que se desenha na imobilidade suspensa de Une montagne qui dort, o passo repetitivo revela a duração de uma existência presa à própria engrenagem do deslocamento. Ao colocar em tensão o tempo vagaroso da matéria gravada e a cadência mecânica da tela, a animação transforma o simples caminhar em um retrato silencioso da pressa moderna: seguimos adiante sem parar, apenas para permanecer no mesmo lugar."
+      ]
     }
   },
   "work": {
     "comingSoon": "Em breve",
     "inPreparation": "Conteúdo em preparação.",
     "backHome": "← Voltar para o início"
+  },
+  "common": {
+    "scrollToTop": "Voltar ao topo"
   }
 }

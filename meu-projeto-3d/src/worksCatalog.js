@@ -34,6 +34,24 @@ const fotosAffiches = Array.from({ length: 40 }, (_, i) => {
     alt: `Affichés - ${num} / 40`,
   };
 });
+const paginasReCycle = Array.from({ length: 142 }, (_, i) => {
+  const num = i + 1;
+  return {
+    type: "image",
+    thumb: `/trabalhos/re-cycle/thumbs/re-cycle-${num}.webp`,
+    src: `/trabalhos/re-cycle/full/re-cycle-${num}.webp`,
+    alt: `(Re)Ciclo - ${num} / 158`,
+  };
+});
+const fotosCharogne = Array.from({ length: 22 }, (_, i) => {
+  const num = i + 1;
+  return {
+    type: "image",
+    thumb: `/trabalhos/charogne/thumbs/charogne-${num}.webp`,
+    src: `/trabalhos/charogne/full/charogne-${num}.webp`,
+    alt: `Charogne - ${num} / 22`,
+  };
+});
 
 export const CATALOGO_TRABALHOS = {
   "lar-partido": {
@@ -127,6 +145,77 @@ export const CATALOGO_TRABALHOS = {
     orientation: "square",
     media: fotosAffiches,
   },
+  metroville: {
+    id: "item10",
+    key: "metroville",
+    slug: "metroville",
+    layout: "stepped-bottom",
+    media: Array.from({ length: 5 }, (_, i) => {
+      const num = i + 1;
+      return {
+        type: "image",
+        thumb: `/trabalhos/metroville/thumbs/metroville-${num}.webp`,
+        src: `/trabalhos/metroville/full/metroville-${num}.webp`,
+        alt: `Metroville - ${num} / 5`,
+      };
+    }),
+  },
+  "re-cycle": {
+    id: "item12",
+    key: "reCycle",
+    slug: "re-cycle",
+    media: paginasReCycle,
+  },
+  "une-montagne-qui-dort": {
+    id: "item13",
+    key: "uneMontagneQuiDort",
+    slug: "une-montagne-qui-dort",
+    media: [
+      {
+        type: "vimeo",
+        vimeoId: "4649773",
+        title: "Une montagne qui dort",
+      },
+    ],
+  },
+  "interior-sem-fronteiras": {
+    id: "item14",
+    key: "interiorSemFronteiras",
+    slug: "interior-sem-fronteiras",
+    layout: "tight-pair",
+    media: [
+      {
+        type: "image",
+        thumb: "/trabalhos/interior-sem-fronteiras/thumbs/interior-1.webp",
+        src: "/trabalhos/interior-sem-fronteiras/full/interior-1.webp",
+        alt: "Interior sem fronteiras - 1 / 2",
+      },
+      {
+        type: "image",
+        thumb: "/trabalhos/interior-sem-fronteiras/thumbs/interior-2.webp",
+        src: "/trabalhos/interior-sem-fronteiras/full/interior-2.webp",
+        alt: "Interior sem fronteiras - 2 / 2",
+      },
+    ],
+  },
+  charogne: {
+    id: "item15",
+    key: "charogne",
+    slug: "charogne",
+    media: fotosCharogne,
+  },
+    "just-walk": {
+    id: "item16",
+    key: "justWalk",
+    slug: "just-walk",
+    media: [
+      {
+        type: "vimeo",
+        vimeoId: "52691422",
+        title: "Just Walk",
+      },
+    ],
+  },
 };
 
 // Lista ordenada para gerar o menu dropdown automaticamente
@@ -141,10 +230,10 @@ export const LISTA_TRABALHOS = [
   { id: "item8", slug: "imposition" },
   { id: "item9", slug: "affiches" },
   { id: "item10", slug: "metroville" },
-  { id: "item11", slug: "ben-patterson" },
+  //{ id: "item11", slug: "ben-patterson" },
   { id: "item12", slug: "re-cycle" },
   { id: "item13", slug: "une-montagne-qui-dort" },
   { id: "item14", slug: "interior-sem-fronteiras" },
   { id: "item15", slug: "charogne" },
-  { id: "item16", slug: "keep-walking" },
+  { id: "item16", slug: "just-walk" },
 ];
