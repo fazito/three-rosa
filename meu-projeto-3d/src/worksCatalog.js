@@ -1,21 +1,21 @@
 export const WORKS_CATALOG = [
-  { slug: "lar-partido", menuKey: "item1", dataKey: "larPartido", year: "2023", cover: "/public/trabalhos/lar-partido/cover.webp" },
-  { slug: "travail", menuKey: "item2", dataKey: "travail", year: "2014–2017", cover: "/public/trabalhos/trabalho/cover.webp" },
-  { slug: "in-the-cage", menuKey: "item3", dataKey: "inTheCage", year: "2014–2015", cover: "/public/trabalhos/in-the-cage/cover.webp" },
-  { slug: "traces", menuKey: "item4", dataKey: "traces", year: "2013", cover: "/public/trabalhos/traces/cover.webp" },
-  { slug: "chinaskee", menuKey: "item5", dataKey: "chinaskee", year: "2003–2023", cover: "/public/trabalhos/chinaskee/cover.webp" },
-  { slug: "rosa-dos-ventos", menuKey: "item6", dataKey: "rosaDosVentos", year: "2012", cover: "/public/trabalhos/rosa-dos-ventos/cover.webp" },
-  { slug: "a-bras-ouverts", menuKey: "item7", dataKey: "aBrasOuverts", year: "2011", cover: "/public/trabalhos/a-bras-ouverts/cover.webp" },
-  { slug: "imposition", menuKey: "item8", dataKey: "imposition", year: "2011–2026", cover: "/public/trabalhos/imposition/cover.webp" },
-  { slug: "affiches", menuKey: "item9", dataKey: "affiches", year: "2011–2026", cover: "/public/trabalhos/affiches/cover.webp" },
-  { slug: "metroville", menuKey: "item10", dataKey: "metroville", year: "2014", cover: "/public/trabalhos/metroville/cover.webp" },
-  //{ slug: "ben-patterson-performance", menuKey: "item11", dataKey: "benPatterson", year: "2010", cover: "/public/trabalhos/ben-patterson/cover.webp" },
-  { slug: "re-cycle", menuKey: "item12", dataKey: "reCycle", year: "2010", cover: "/public/trabalhos/re-cycle/cover.webp" },
-  { slug: "une-montagne-qui-dort", menuKey: "item13", dataKey: "uneMontagneQuiDort", year: "2010", cover: "/public/trabalhos/une-montagne-qui-dort/cover.webp" },
-  { slug: "la-traversee", menuKey: "item14", dataKey: "laTraversee", year: "2008", cover: "/public/trabalhos/la-traversee/cover.webp" },
-  { slug: "charogne", menuKey: "item15", dataKey: "charogne", year: "2006", cover: "/public/trabalhos/charogne/cover.webp" },
-  { slug: "just-walk", menuKey: "item16", dataKey: "justWalk", year: "2005", cover: "/public/trabalhos/just-walk/cover.webp" },
-  { slug: "interior-sem-fronteiras", menuKey: "item17", dataKey: "interiorSemFronteiras", year: "2004", cover: "/public/trabalhos/interior-sem-fronteiras/cover.webp" }
+  { slug: "lar-partido", menuKey: "item1", dataKey: "larPartido", year: "2023", cover: "/trabalhos/lar-partido/cover.webp" },
+  { slug: "travail", menuKey: "item2", dataKey: "travail", year: "2014–2017", cover: "/trabalhos/trabalho/cover.webp" },
+  { slug: "in-the-cage", menuKey: "item3", dataKey: "inTheCage", year: "2014–2015", cover: "/trabalhos/in-the-cage/cover.webp" },
+  { slug: "traces", menuKey: "item4", dataKey: "traces", year: "2013", cover: "/trabalhos/traces/cover.webp" },
+  { slug: "chinaskee", menuKey: "item5", dataKey: "chinaskee", year: "2003–2023", cover: "/trabalhos/chinaskee/cover.webp" },
+  { slug: "rosa-dos-ventos", menuKey: "item6", dataKey: "rosaDosVentos", year: "2012", cover: "/trabalhos/rosa-dos-ventos/cover.webp" },
+  { slug: "a-bras-ouverts", menuKey: "item7", dataKey: "aBrasOuverts", year: "2011", cover: "/trabalhos/a-bras-ouverts/cover.webp" },
+  { slug: "imposition", menuKey: "item8", dataKey: "imposition", year: "2011–2026", cover: "/trabalhos/imposition/cover.webp" },
+  { slug: "affiches", menuKey: "item9", dataKey: "affiches", year: "2011–2026", cover: "/trabalhos/affiches/cover.webp" },
+  { slug: "metroville", menuKey: "item10", dataKey: "metroville", year: "2014", cover: "/trabalhos/metroville/cover.webp" },
+  //{ slug: "ben-patterson-performance", menuKey: "item11", dataKey: "benPatterson", year: "2010", cover: "/trabalhos/ben-patterson/cover.webp" },
+  { slug: "re-cycle", menuKey: "item12", dataKey: "reCycle", year: "2010", cover: "/trabalhos/re-cycle/cover.webp" },
+  { slug: "une-montagne-qui-dort", menuKey: "item13", dataKey: "uneMontagneQuiDort", year: "2010", cover: "/trabalhos/une-montagne-qui-dort/cover.webp" },
+  { slug: "la-traversee", menuKey: "item14", dataKey: "laTraversee", year: "2008", cover: "/trabalhos/la-traversee/cover.webp" },
+  { slug: "charogne", menuKey: "item15", dataKey: "charogne", year: "2006", cover: "/trabalhos/charogne/cover.webp" },
+  { slug: "just-walk", menuKey: "item16", dataKey: "justWalk", year: "2005", cover: "/trabalhos/just-walk/cover.webp" },
+  { slug: "interior-sem-fronteiras", menuKey: "item17", dataKey: "interiorSemFronteiras", year: "2004", cover: "/trabalhos/interior-sem-fronteiras/cover.webp" }
 ];
 
 const desenhosTrabalho = Array.from({ length: 605 }, (_, i) => {
