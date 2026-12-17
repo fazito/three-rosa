@@ -1,0 +1,112 @@
+@use "sass:map";
+@use "../config";
+
+.works-overview-page {
+  min-height: 100vh;
+  background-color: #ffffff;
+  color: #111111;
+  padding: clamp(40px, 5vw, 80px) clamp(24px, 5vw, 72px) clamp(72px, 8vw, 120px);
+
+  .works-overview-container {
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+  }
+
+  .works-overview-header {
+    margin-bottom: clamp(32px, 4vw, 56px);
+
+    .works-overview-title {
+      @include config.heading("h1");
+      color: #111111;
+      font-weight: map.get(config.$font-weights, "bold");
+      margin: 0;
+    }
+  }
+
+  .works-grid {
+    display: grid;
+    /* Cards menores por padrão (mínimo 240px) que crescem proporcionalmente com a tela */
+    grid-template-columns: repeat(auto-fill, minmax(clamp(230px, 21vw, 340px), 1fr));
+    /* Mais espaço de respiro fluido entre linhas e colunas */
+    gap: clamp(36px, 4.5vw, 64px) clamp(28px, 3.5vw, 52px);
+  }
+
+  .work-card {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+    .work-card-thumb {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      border-radius: 4px;
+      background-color: #f4f4f4;
+      border: 1px solid rgba(0, 0, 0, 0.06);
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.4s ease, opacity 0.3s ease;
+      }
+    }
+
+    .work-card-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+
+      .work-card-title {
+        margin: 0;
+        font-size: clamp(14.5px, 1.1vw, 16.5px);
+        font-weight: map.get(config.$font-weights, "medium");
+        color: #111111;
+        line-height: 1.35;
+        transition: color 0.2s ease;
+      }
+
+      .work-card-year {
+        font-size: 12.5px;
+        color: #666666;
+        white-space: nowrap;
+      }
+    }
+
+    &:hover {
+      .work-card-thumb img {
+        transform: scale(1.03);
+      }
+
+      .work-card-title {
+        color: config.$color-pink;
+      }
+    }
+  }
+
+  .works-overview-statement-section {
+    max-width: 68ch;
+    margin: clamp(64px, 7vw, 100px) auto 0 auto;
+    padding-top: clamp(40px, 5vw, 64px);
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    text-align: left;
+
+    .works-overview-statement {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+
+      p {
+        margin: 0;
+        font-size: clamp(15px, 1.15vw, 16.5px);
+        line-height: 1.75;
+        color: #2b2b2b;
+      }
+    }
+  }
+}

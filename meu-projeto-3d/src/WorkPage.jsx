@@ -5,7 +5,7 @@ import useEmblaCarousel from "embla-carousel-react";
 import { CATALOGO_TRABALHOS, LISTA_TRABALHOS } from "./worksCatalog";
 import "./WorkPage.scss";
 import { Canvas } from "@react-three/fiber";
-import { OrbitControls, Stage } from "@react-three/drei";
+import { OrbitControls, Stage, Bounds } from "@react-three/drei";
 import { Model } from "./Modelo";
 
 const BATCH_SIZE = 60;
@@ -257,21 +257,10 @@ function WorkPageContent({ slug }) {
   );
 }
 
-// Visualizador 3D com ativação de zoom sob demanda e câmera responsiva para celular
+// Visualizador 3D com ativação de zoom sob demanda para não travar o scroll da página
 function Interactive3DViewer({ t }) {
   const [zoomActive, setZoomActive] = useState(false);
-  const [isMobile, setIsMobile] = useState(() =>
-    typeof window !== 'undefined' ? window.innerWidth <= 768 : false
-  );
   const containerRef = useRef(null);
-
-  useEffect(() => {
-    const handleResize = () => {
-      setIsMobile(window.innerWidth <= 768);
-    };
-    window.addEventListener('resize', handleResize);
-    return () => window.removeEventListener('resize', handleResize);
-  }, []);
 
   useEffect(() => {
     const handleOutsideClick = (e) => {
@@ -280,30 +269,28 @@ function Interactive3DViewer({ t }) {
       }
     };
     const handleKeyDown = (e) => {
-      if (e.key === 'Escape') setZoomActive(false);
+      if (e.key === "Escape") setZoomActive(false);
     };
 
-    document.addEventListener('pointerdown', handleOutsideClick);
-    window.addEventListener('keydown', handleKeyDown);
+    document.addEventListener("pointerdown", handleOutsideClick);
+    window.addEventListener("keydown", handleKeyDown);
     return () => {
-      document.removeEventListener('pointerdown', handleOutsideClick);
-      window.removeEventListener('keydown', handleKeyDown);
+      document.removeEventListener("pointerdown", handleOutsideClick);
+      window.removeEventListener("keydown", handleKeyDown);
     };
   }, []);
-
-  // No celular, afasta a câmera (ou reduz a escala) para a escultura caber inteira sem cortes
-  const cameraPosition = isMobile ? [4.6, 0, 0.8] : [3, 0, 0.5];
-  const modelScale = isMobile ? 1.3 : 1.5;
 
   return (
     <div ref={containerRef} className="work-model-3d-wrapper">
       <div
-        className={`work-model-3d ${zoomActive ? 'zoom-active' : ''}`}
+        className={`work-model-3d ${zoomActive ? "zoom-active" : ""}`}
         onPointerDown={() => setZoomActive(true)}
       >
-        <Canvas camera={{ position: cameraPosition, fov: 50 }}>
+        <Canvas camera={{ position: [3, 0, 0.5], fov: 50 }}>
           <Stage environment="city" intensity={0.6} adjustCamera={false}>
-            <Model scale={modelScale} />
+            <Bounds fit clip margin={1.15}>
+              <Model />
+            </Bounds>
           </Stage>
           <OrbitControls
             makeDefault
@@ -311,8 +298,8 @@ function Interactive3DViewer({ t }) {
             enableDamping
             enableZoom={zoomActive}
             enablePan={false}
-            minDistance={0.1}
-            maxDistance={12}
+            minDistance={0.5}
+            maxDistance={10}
           />
         </Canvas>
       </div>
@@ -324,14 +311,16 @@ function Interactive3DViewer({ t }) {
           onClick={() => setZoomActive((prev) => !prev)}
         >
           {zoomActive
-            ? t('work.zoomActive', 'Zoom ativo (clique fora para rolar a página)')
-            : t('work.zoomEnable', 'Clique na obra para ativar zoom')}
+            ? t(
+                "work.zoomActive",
+                "Zoom ativo (clique fora para rolar a página)",
+              )
+            : t("work.zoomEnable", "Clique na obra para ativar zoom")}
         </button>
       </div>
     </div>
   );
 }
-
 
 // Componente isolado do Lightbox com física de arraste real e carregamento sob demanda
 function LightboxCarousel({ images, initialIndex, title, onClose }) {

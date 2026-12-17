@@ -1,123 +1,112 @@
-import { useState, useRef, useEffect } from "react";
-import { Link } from "react-router-dom";
-import { useTranslation } from "react-i18next";
-import { LISTA_TRABALHOS } from "./worksCatalog";
+import { useState, useEffect } from 'react';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
+//import { LISTA_TRABALHOS } from "./worksCatalog";
+import { WORKS_CATALOG } from './worksCatalog';
 import "./Navbar.scss";
 
 export function Navbar() {
+  const { t, i18n } = useTranslation();
   const [menuAberto, setMenuAberto] = useState(false);
   const [dropdownAberto, setDropdownAberto] = useState(false);
-  const { t, i18n } = useTranslation();
-  const timeoutRef = useRef(null);
+  const location = useLocation();
+  const navigate = useNavigate();
 
-  const alternarMenu = () => setMenuAberto(!menuAberto);
-  const mudarIdioma = (lng) => i18n.changeLanguage(lng);
-
-  const abrirDropdown = () => {
-    if (window.innerWidth <= 768) return; // Evita duplo disparo no toque mobile
-    if (timeoutRef.current) clearTimeout(timeoutRef.current);
-    setDropdownAberto(true);
+  const changeLanguage = (lng) => {
+    i18n.changeLanguage(lng);
   };
 
-  const fecharDropdown = () => {
-    if (window.innerWidth <= 768) return;
-    timeoutRef.current = setTimeout(() => {
-      setDropdownAberto(false);
-    }, 200);
-  };
-
-  const alternarDropdown = (e) => {
-    e.stopPropagation();
-    if (timeoutRef.current) clearTimeout(timeoutRef.current);
-    setDropdownAberto((prev) => !prev);
-  };
-
-  useEffect(() => {
-    document.body.style.overflow = menuAberto ? "hidden" : "";
-    return () => {
-      document.body.style.overflow = "";
-    };
-  }, [menuAberto]);
-
-  const fecharTudo = () => {
+  const fecharMenus = () => {
     setMenuAberto(false);
     setDropdownAberto(false);
   };
 
+  const handleWorksTriggerClick = () => {
+    if (window.innerWidth <= 768) {
+      setDropdownAberto((prev) => !prev);
+    } else {
+      fecharMenus();
+      navigate('/trabalhos');
+    }
+  };
+
+  useEffect(() => {
+    if (menuAberto) {
+      document.body.style.overflow = 'hidden';
+    } else {
+      document.body.style.overflow = '';
+    }
+    return () => {
+      document.body.style.overflow = '';
+    };
+  }, [menuAberto]);
+
   return (
-    <nav className="navbar">
+    <header className="navbar">
       <div className="nav-brand-group">
-        <Link to="/" className="nav-logo-text" onClick={fecharTudo}>
+        <Link to="/" className="nav-logo-text" onClick={fecharMenus}>
           TIAGO FAZITO
         </Link>
-
         <div className="lang-switcher">
-          <button
-            className={i18n.language.startsWith("pt") ? "active" : ""}
-            onClick={() => mudarIdioma("pt")}
-          >
-            PT
-          </button>
-          <button
-            className={i18n.language.startsWith("fr") ? "active" : ""}
-            onClick={() => mudarIdioma("fr")}
-          >
-            FR
-          </button>
-          <button
-            className={i18n.language.startsWith("en") ? "active" : ""}
-            onClick={() => mudarIdioma("en")}
-          >
-            EN
-          </button>
+          <button onClick={() => changeLanguage('pt')} className={i18n.language === 'pt' ? 'active' : ''}>PT</button>
+          <button onClick={() => changeLanguage('fr')} className={i18n.language === 'fr' ? 'active' : ''}>FR</button>
+          <button onClick={() => changeLanguage('en')} className={i18n.language === 'en' ? 'active' : ''}>EN</button>
         </div>
       </div>
 
-      <button className="menu-burger-btn" onClick={alternarMenu}>
-        {menuAberto ? "✕" : "☰"}
+      <button
+        className="menu-burger-btn"
+        onClick={() => setMenuAberto(!menuAberto)}
+        aria-label="Menu"
+      >
+        {menuAberto ? '✕' : '☰'}
       </button>
 
-      <div className={`nav-links ${menuAberto ? "mobile-aberto" : ""}`}>
+      <nav className={`nav-links ${menuAberto ? 'mobile-aberto' : ''}`}>
         <div
           className="dropdown-container"
-          onMouseEnter={abrirDropdown}
-          onMouseLeave={fecharDropdown}
+          onMouseEnter={() => window.innerWidth > 768 && setDropdownAberto(true)}
+          onMouseLeave={() => window.innerWidth > 768 && setDropdownAberto(false)}
         >
           <button
             type="button"
-            className={`dropdown-trigger-btn ${dropdownAberto ? "ativo-mobile" : ""}`}
-            onClick={alternarDropdown}
+            className={`dropdown-trigger-btn ${dropdownAberto ? 'ativo-mobile' : ''}`}
+            onClick={handleWorksTriggerClick}
           >
-            {t("menu.works.main")}{" "}
-            <span className="arrow-icon">{dropdownAberto ? "▲" : "▼"}</span>
+            {t('menu.works.main')}{' '}
+            <span className="arrow-icon">{dropdownAberto ? '▲' : '▼'}</span>
           </button>
 
-          <div className={`dropdown-menu ${dropdownAberto ? "show" : ""}`}>
-            {LISTA_TRABALHOS.map((item) => (
+          <div className={`dropdown-menu ${dropdownAberto ? 'show' : ''}`}>
+            <Link
+              to="/trabalhos"
+              onClick={fecharMenus}
+              className={`dropdown-all-link ${location.pathname === '/trabalhos' ? 'active-link' : ''}`}
+            >
+              {t('menu.works.all')}
+            </Link>
+
+            {WORKS_CATALOG.map((work) => (
               <Link
-                key={item.id}
-                to={`/trabalhos/${item.slug}`}
-                onClick={fecharTudo}
+                key={work.slug}
+                to={`/trabalhos/${work.slug}`}
+                onClick={fecharMenus}
+                className={location.pathname === `/trabalhos/${work.slug}` ? 'active-link' : ''}
               >
-                {t(`menu.works.${item.id}`)}
+                {t(`menu.works.${work.menuKey}`)}
               </Link>
             ))}
           </div>
         </div>
 
-        <Link to="/exposicoes" onClick={fecharTudo}>
-          {t("menu.exhibitions")}
+        <Link to="/exposicoes" onClick={fecharMenus}>{t('menu.exhibitions')}</Link>
+        <Link to="/bio" onClick={fecharMenus}>{t('menu.bio')}</Link>
+        <Link to="/textos" onClick={fecharMenus}>{t('menu.texts')}</Link>
+        <Link to="/contato" className="nav-btn-destaque" onClick={fecharMenus}>
+          {t('menu.contact')}
         </Link>
-        <Link to="/bio" onClick={fecharTudo}>
-          {t("menu.bio")}
-        </Link>
-        <Link to="/textos" onClick={fecharTudo}>
-          {t("menu.texts")}
-        </Link>
-        <Link to="/contato" className="nav-btn-destaque" onClick={fecharTudo}>
-          {t("menu.contact")}
-        </Link>
-      </div>
-    </nav>
+      </nav>
+    </header>
   );
 }
+

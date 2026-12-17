@@ -1,11 +1,12 @@
 {
   "menu": {
     "exhibitions": "Exposições",
-    "bio": "Bio",
+    "bio": "Bio/CV",
     "texts": "Textos",
     "contact": "Contato",
     "works": {
       "main": "Trabalhos",
+      "all": "Todos os trabalhos",
       "item1": "Lar Partido",
       "item2": "Travail",
       "item3": "In the Cage",
@@ -19,10 +20,19 @@
       "item11": "Ben Patterson",
       "item12": "(Re)Ciclo",
       "item13": "Une montagne qui dort",
-      "item14": "Interior sem Fronteiras",
+      "item14": "La traversée",
       "item15": "Charogne",
-      "item16": "Just Walk"
+      "item16": "Just Walk",
+      "item17": "Interior sem Fronteiras"
     }
+  },
+  "worksOverview": {
+    "title": "Trabalhos",
+    "statement": [
+      "Minha prática artística opera na fricção entre dispositivos de fechamento, como muros, leis, celas urbanas, sistemas de vigilância e vitrines do espetáculo, e gestos de abertura, escavação e resistência. Atravessado pelo conceito brasileiro de fresta, formulado por Luiz Antonio Simas e Luiz Rufino como a brecha inventiva onde a vida insiste em brotar diante das arquiteturas de controle, meu trabalho investiga como o corpo recusa sua domesticação pelo trabalho e pelo relógio, reencontrando sua potência sensível no drible, na síncope e no saber das ruas.",
+      "Forjada no trânsito contínuo entre o Brasil e a França ao longo de duas décadas, essa pesquisa assume o deslocamento e o entre-lugar não apenas como condição biográfica, mas como método de leitura do mundo. Seja nos vãos emparedados e nas paredes silenciadas de Paris, na deriva registrada sobre linhas de GPS, na repetição diária de autorretratos feitos nos intervalos do expediente burocrático ou na mala espelhada que dissolve fronteiras geográficas, busco abrir fissuras no mapa e no cotidiano para afirmar laços onde tudo conspira para o isolamento.",
+      "Transitando entre pintura, xilogravura, desenho, vídeo, fotografia e livro de artista, recuso a superfície lisa e descartável das imagens contemporâneas em favor da espessura do fazer. Seja no desvio situacionista de catálogos condenados ao lixo, na coleta de rastros esquecidos pela história oficial ou no sulco da goiva sobre a madeira que se prolonga no papel, cada obra acolhe o fragmento e aquilo que a norma rejeita, apostando na brecha mínima por onde a existência ainda pode respirar e se reinventar."
+    ]
   },
   "hero": {
     "title": "Tiago Fazito",
@@ -36,42 +46,38 @@
         "Data: 2023",
         "Série: 5 desenhos",
         "Técnica: Desenho sobre papel",
-        "Dimensões: 42 X 29,7 cm (cada desenho)."
+        "Dimensões: 42 x 29,7 cm (cada desenho)."
       ],
       "paragraphs": [
-        "A série se articula como uma investigação sobre arquitetura, identidade e deslocamento, tomando edifícios fragmentados como metáforas visuais de uma experiência subjetiva de não pertencimento. Essas construções “cortadas” são apropriadas como imagens de uma estética da ausência e da incompletude, onde a cidade se revela como espaço em constante transformação e ruptura.",
-        "A experiência de viver entre dois territórios é traduzida em uma poética do entre-lugar, onde a identidade se constitui de forma instável e híbrida. Nesse contexto, o trabalho dialoga com o conceito de Unheimlich, formulado por Sigmund Freud, que descreve a coexistência do familiar e do estranho. A arquitetura, tradicionalmente associada à ideia de lar e estabilidade, é aqui ressignificada como espaço de ambiguidade e tensão.",
-        "Os edifícios tornam-se, assim, projeções de um estado psíquico, operando como metáforas visuais do inconsciente, onde presença e ausência, interior e exterior, se confundem. A recusa da perspectiva tradicional reforça essa instabilidade perceptiva, aproximando a obra de uma desconstrução do espaço representacional e intensificando a sensação de deslocamento.",
-        "Dessa forma, a série propõe uma leitura da cidade como campo afetivo e simbólico, onde arquitetura e subjetividade se entrelaçam. O que emerge é uma cartografia fragmentada do lar, marcada por fissuras, cortes e ambiguidades — um espaço onde o familiar se torna inquietante e o pertencimento permanece em suspensão."
+        "A série toma edifícios fatiados e construções interrompidas como metáforas visuais de uma experiência subjetiva de deslocamento e não pertencimento. Desenhados sobre o papel com precisão contida, esses fragmentos arquitetônicos subvertem a ideia tradicional da casa como abrigo estável e inviolável.",
+        "Assim como a cidade se transforma sob demolições e reformas que expõem as entranhas íntimas dos antigos sobrados, cada edifício cortado revela a fragilidade das fronteiras entre o privado e o público. A arquitetura perde sua solidez monumental para exibir suas cicatrizes, vazios e paredes suspensas no ar.",
+        "Traduzindo em traço a vivência de habitar dois territórios, os desenhos operam na fissura onde o familiar se torna inquietante e a identidade permanece híbrida. O que emerge é uma cartografia afetiva do lar em suspensão, um espaço feito de ausências e passagens abertas."
       ]
     },
     "travail": {
-      "title": "Travail(Trabalho)",
+      "title": "Travail (Trabalho)",
       "caption": [
-        "Data: 2014/2017",
+        "Data: 2014 a 2017",
         "Série: 605 desenhos",
         "Técnica: Desenho sobre papel",
-        "Dimensões: 15 X 21 cm (cada desenho)"
+        "Dimensões: 15 x 21 cm (cada desenho)."
       ],
       "paragraphs": [
-        "A série se inscreve como uma reflexão sobre tempo, repetição e subjetividade na arte contemporânea, partindo de uma experiência de trabalho burocrático marcada pela monotonia e pelo automatismo. Em diálogo com o mito de Sísifo reinterpretado por Albert Camus, o projeto transforma a repetição cotidiana em procedimento artístico.",
-        "A produção diária de autorretratos ativa uma lógica de prática processual e serialidade, onde o gesto repetido funciona como resistência ao esvaziamento da experiência. O uso de carimbos, datas e materiais de escritório desloca elementos do universo administrativo para o campo artístico, operando uma ressignificação crítica do trabalho e aproximando a obra de estratégias de apropriação e ready-made.",
-        "Os carimbos com palavras introduzem uma dimensão de arquivo afetivo, registrando variações subjetivas dentro de uma estrutura rígida e repetitiva. Assim, o autorretrato deixa de ser representação estática e passa a operar como índice temporal e emocional, evidenciando a tensão entre padronização e singularidade.",
-        "Dessa forma, a série transforma a rotina burocrática em campo de experimentação estética, onde repetição, tempo e linguagem administrativa são reconfigurados como matéria sensível e crítica."
+        "Nascida da experiência repetitiva de um trabalho burocrático, a série reúne 605 autorretratos desenhados diariamente ao longo de anos sobre papéis de escritório marcados por carimbos e datas. Em diálogo com o mito de Sísifo, de Albert Camus, a monotonia do expediente deixa de ser apenas esvaziamento para tornar-se procedimento artístico e exercício de auto-observação.",
+        "Enquanto a vida pulsa lá fora no movimento livre das avenidas, o corpo aqui permanece confinado à verticalidade de uma sala fechada, submetido ao automatismo das tarefas administrativas que tentam reduzi-lo a mera peça de engrenagem. O olhar volta-se forçosamente para dentro, transformando o rosto desenhado dia após dia em sismógrafo íntimo do tempo vivido.",
+        "Ao deslocar papéis e carimbos de sua função utilitária para o campo sensível do desenho, cada folha conquista um espaço de respiro e reinvenção dentro da engrenagem cotidiana. A repetição exaustiva transfigura-se em ato de resistência, preservando o rastro vivo onde tudo conspirava para apagá-lo."
       ]
     },
     "inTheCage": {
       "title": "In the CAGE (O pintor da vida contemporânea)",
       "caption": [
-        "Data: 2014/2015",
+        "Data: 2014 a 2015",
         "Técnica: Vídeo colorido, silencioso, 33min32 (loop), Paris"
       ],
       "paragraphs": [
-        "“In the CAGE” se configura como uma instalação que articula vigilância, tempo e subjetividade no contexto da vida contemporânea. A partir da apropriação de imagens de câmeras de segurança, o trabalho se insere em uma lógica de estética da vigilância, onde o artista transforma um dispositivo funcional em ferramenta de produção poética.",
-        "A edição sequencial dos fragmentos, organizados cronologicamente, constrói uma narrativa baseada na duração e repetição, evidenciando o fluxo contínuo dos dias e a diluição da individualidade no cotidiano laboral. O artista aparece como figura recorrente, quase anônima, aproximando a obra de uma reflexão sobre presença e apagamento.",
-        "O título evoca simultaneamente a sensação de confinamento — remetendo à ideia de clausura — e dialoga com John Cage, sugerindo uma leitura do cotidiano como composição, onde o acaso e a repetição estruturam a experiência. Já o subtítulo estabelece uma interlocução com Charles Baudelaire, atualizando a figura do “pintor da vida moderna” para o contexto contemporâneo, marcado pela mediação tecnológica e pelo trabalho alienado.",
-        "Ao utilizar um monitor de segurança como suporte expositivo, a obra reforça uma dimensão de deslocamento de contexto e de crítica institucional, aproximando-se de práticas que exploram o circuito fechado e a imagem de baixa resolução como linguagem.",
-        "Assim, o trabalho tensiona a identidade do artista — formado em pintura, mas inserido em um sistema burocrático — propondo uma reflexão irônica sobre o lugar da arte e do artista hoje. “In the CAGE” emerge como uma espécie de autorretrato expandido, onde vigilância, repetição e mediação tecnológica redefinem o gesto pictórico como captura e edição do real."
+        "Realizada simultaneamente à série Travail no interior de um mesmo ambiente burocrático em Paris, a instalação apropria-se de imagens de câmeras de segurança para subverter um dispositivo técnico de controle e transformá-lo em matéria poética. Organizados cronologicamente em um fluxo contínuo, os fragmentos expõem a repetição exaustiva dos dias, o automatismo sisífico das tarefas e o esforço institucional para domesticar o corpo dentro da rotina administrativa.",
+        "Enquanto os desenhos diários de Travail voltam o olhar para dentro em busca de um espaço íntimo de respiro, aqui a lente de vigilância observa o confinamento pelo lado de fora: fria, vertical e impessoal, reduzindo a presença humana a um dado protocolar. Preso à imobilidade da sala fechada, o sujeito recorrente surge quase anônimo no enquadramento fixo, submetido ao compasso mecânico das horas e dos gestos repetidos.",
+        "Ao revelar a duração bruta desse enclausuramento cotidiano, a obra abre uma brecha crítica no olhar automatizado da máquina. A serialidade implacável das imagens transforma o arquivo administrativo em uma reflexão aguda sobre presença, tempo e o desgaste invisível do corpo no trabalho."
       ]
     },
     "traces": {
@@ -83,27 +89,24 @@
         "Dimensões: 29,7 x 21 cm (cada desenho)."
       ],
       "paragraphs": [
-        "A série propõe uma investigação poética sobre o conceito de traço como dispositivo central da arte contemporânea, articulando memória, corpo e território. “Traces” opera no campo do processo e da deriva urbana, aproximando-se de práticas situacionistas, onde o caminhar se torna gesto artístico e método de produção de sentido.",
-        "Ao longo de 96 dias, o artista ativa o olhar para o infraordinário, conceito desenvolvido por Georges Perec, que propõe uma atenção radical ao banal, ao que normalmente passa despercebido na vida cotidiana. Em vez de buscar o extraordinário, Perec sugere investigar aquilo que está sempre presente, mas raramente é percebido: gestos repetidos, paisagens ordinárias, ritmos urbanos. Nesse sentido, o trabalho se insere em uma prática de reeducação do olhar, onde o desenho funciona como ferramenta de desaceleração e de inscrição do cotidiano.",
-        "O desenho deixa de ser apenas representação para se tornar registro de experiência, evidenciando o tempo, o corpo em deslocamento e a relação sensível com o espaço urbano. A sobreposição entre o traçado manual e o percurso em GPS explicita uma tensão entre analógico e digital, real e virtual, instaurando uma lógica de camadas, arquivo e cartografia subjetiva.",
-        "Ao confrontar a cidade, o artista inscreve seu gesto na continuidade histórica do espaço urbano, produzindo uma espécie de arqueologia do presente. Cada traço se torna vestígio de uma experiência vivida, ao mesmo tempo singular e anônima, como a própria cidade.",
-        "Assim, “Traces” se configura como um conjunto de fragmentos, onde a relação entre memória e esquecimento se materializa. O que permanece não é a totalidade da experiência, mas seus resíduos: rastros, camadas e inscrições — evidências de uma prática que transforma o cotidiano em matéria sensível e reflexiva."
+        "Durante noventa e seis dias consecutivos, o caminhar sem rumo fixo pela cidade torna-se gesto de escuta e atenção radical ao infraordinário, aquilo que o hábito cotidiano torna invisível. Ao sobrepor o traço manual do desenho às linhas frias registradas por GPS em transparência, a série tensiona a experiência sensível do corpo contra a planificação abstrata do mapa digital.",
+        "Nessa entrega paciente ao acaso das calçadas, cada rua percorrida deixa de ser apenas via de passagem para revelar suas histórias mínimas, texturas e encontros fortuitos. O desenho atua como prática de desaceleração, registrando a cadência irregular dos passos e a intimidade tecida entre o caminhante e o território.",
+        "Mais do que representar um trajeto, cada folha funciona como arquivo afetivo da passagem. Na margem entre memória e esquecimento, o que permanece não é a totalidade da cidade percorrida, mas seus resíduos: pegadas, camadas e inscrições que transformam a deriva diária em cartografia poética."
       ]
     },
     "chinaskee": {
       "title": "Chinaskee PEREIRA DA SILVA",
       "caption": [
-        "Data: 2003/2023",
+        "Data: 2003 a 2023",
         "Dispositivo: Projeção sobre tela de pintura em branco e pintura.",
         "Técnica: Vídeo colorido, silencioso, 9min 36s, loop. Acrílica sobre compensado de madeira recortada.",
-        "Dimensões: Tela de projeção - 140 X 105 cm - Pintura",
+        "Dimensões: Tela de projeção 140 x 105 cm e pintura.",
         "Especificações técnicas de montagem: A pintura será suspensa por fios de nylon e posicionada ao lado da projeção."
       ],
       "paragraphs": [
-        "“Chinaskee” pode ser entendido como uma operação de deslocamento e expansão da pintura no campo da arte contemporânea. Inicialmente concebida como pintura em suporte tradicional (madeira), a obra rompe com a lógica do quadro ao eliminar o fundo e afirmar a figura como objeto, aproximando-se de uma dimensão híbrida entre pintura e escultura.",
-        "A incompletude da peça ativa uma poética do processo e do inacabado, onde o acaso e a contingência tornam-se motores criativos. Ao ser retirada do espaço institucional e inserida no cotidiano, a obra passa por uma descontextualização, transformando-se em dispositivo móvel de experimentação.",
-        "Chinaskee assume uma dimensão de persona artística, operando como mediador entre realidade e ficção. Sua circulação por diferentes contextos — bares, viagens, eventos — inscreve o trabalho em uma lógica de arte relacional e de performatividade, onde a obra se constrói na interação com o mundo.",
-        "O registro fotográfico dessas experiências desloca ainda mais o estatuto da pintura, inserindo-a em um campo intermidiático, entre imagem fixa e narrativa, objeto e documento. Assim, Chinaskee existe como uma prática de errância e mobilidade, tensionando fronteiras entre linguagens e propondo uma pintura expandida que se realiza na vida."
+        "Nascido como uma pintura inacabada e recortada da madeira até restar apenas a figura suspensa sem fundo, Chinaskee abandona o repouso da parede para vagar pelo mundo como um companheiro errante. Esquecido no porta-malas até ganhar vida em uma fotografia de bar, o personagem inicia uma trajetória nômade que o liberta do isolamento do ateliê e o devolve ao fluxo vivo da cidade.",
+        "Como um observador boêmio que decifra a urbe pela intimidade de suas noites, bares, celebrações e encontros anônimos, Chinaskee atravessa países e rituais deixando-se registrar ao lado de desconhecidos e celebridades. Em cada parada, dribla a condição de objeto descartado para afirmar laços, absorver o pulso das calçadas e colecionar fragmentos pulsantes do cotidiano.",
+        "Deslocada do espaço expositivo para o tumulto do mundo, a obra habita o intervalo entre pintura e escultura, fotografia e vídeo, pausa e movimento. Nessa peregrinação contínua, o próprio ato de pintar converte-se em experiência compartilhada, transformando uma silhueta solta em presença viva."
       ]
     },
     "rosaDosVentos": {
@@ -114,10 +117,9 @@
         "Dimensões: 180 x 180 x 180 cm"
       ],
       "paragraphs": [
-        "Rosa dos Ventos não aponta apenas direções — ela hesita, desvia, reaprende o gesto de orientar. Suspensa por um fio quase invisível, a forma flutua como se o próprio ar fosse cúmplice do equilíbrio. Não há chão fixo, apenas a tensão delicada entre o peso dos fragmentos e a leveza do que os sustenta.",
-        "Os braços, esfolados, desvelados até o limite da carne, deixam de ser instrumentos de ação para se tornarem vetores. Já não tocam, não abraçam, não seguram — indicam. Cada músculo exposto parece tensionar um rumo possível, como se o corpo, ao se fragmentar, encontrasse novas maneiras de dizer “por aqui”. A anatomia deixa de ser íntima e passa a ser cartográfica.",
-        "A pintura acrílica sobre madeira guarda a memória do gesto, das camadas, da insistência da mão que constrói enquanto revela. Há algo de preciso e, ao mesmo tempo, de instável: como se cada direção proposta fosse também uma dúvida. Norte, sul, leste, oeste — ou aquilo que escapa entre eles.",
-        "Mostrar caminhos, aqui, não é oferecer certezas. É suspender o instante da escolha. É fazer do corpo um instrumento de orientação que não se impõe, mas sugere; que não guia, mas convida. Na Rosa dos Ventos, perder-se talvez seja o primeiro passo para realmente ver para onde ir."
+        "Suspensa no espaço por um fio quase invisível, Rosa dos Ventos substitui a certeza das bússolas por braços esfolados, pintados sobre madeira, que flutuam sem chão fixo. Desvelados até o limite da carne, esses membros deixam de tocar ou segurar para se tornarem vetores tensos no ar, transformando o corpo, lugar de invenção de outros sentidos, em instrumento cartográfico.",
+        "Como o caminhante que conhece as encruzilhadas e descobre a cidade justamente quando aceita perder-se em suas vielas, a obra recusa a linha reta e o destino pré-traçado. Cada músculo exposto tensiona um rumo possível, sugerindo que orientar-se no mundo exige antes acolher a dúvida, a ginga e o desvio.",
+        "Entre o peso dos fragmentos e a leveza que os equilibra, norte, sul, leste e oeste abrem-se para aquilo que escapa entre os pontos cardeais. Ao suspender o instante da escolha, a escultura convida o olhar à errância, lembrando que perder-se talvez seja o primeiro passo para realmente ver para onde ir."
       ]
     },
     "aBrasOuverts": {
@@ -126,37 +128,39 @@
         "Data: 2011",
         "Técnica: Vídeo performance (acrílica sobre madeirite recortado, caminhada urbana)",
         "Duração: 16'47\"",
-        "Formato: MPEG-4 Video, 1280 × 720 px, áudio Linear PCM."
+        "Formato: MPEG-4 Video, 1280 x 720 px, áudio Linear PCM."
       ],
       "paragraphs": [
-        "« La pensée a des ailes. Nul ne peut arrêter son envol. » — Averroes",
-        "Sob o pulso apressado da metrópole, os corpos costumam cruzar o espaço em linha reta, encolhidos contra o vento e contra o relógio. Onde Chronos exige urgência e economia de gestos, a cidade torna-se apenas passagem — um intervalo entre um ponto e outro.",
-        "Em À bras ouverts, uma fenda se abre nesse fluxo. De costas para a câmera, atravessando o asfalto úmido e espelhado, uma figura caminha sem destino certo, sustentando sobre as costas uma envergadura rígida: dois braços vermelhos, pintados em acrílica sobre madeirite recortado, estendidos em direção ao que passa.",
-        "O passo é lento, quase suspenso. Ao carregar essa extensão pictórica pelo espaço público, a caminhada deixa de ser deslocamento para tornar-se escultura em trânsito e território de contemplação. Entre o peso da madeira e a leveza da deriva, o gesto permanece em aberto: uma silhueta que dilata o espaço ao redor, recusa a pressa e oferece ao ritmo indiferente da rua uma pausa silenciosa."
+        "« La pensée a des ailes. Nul ne peut arrêter son envol. » (Averróis)",
+        "Sob o pulso apressado da metrópole, os corpos costumam cruzar o espaço em linha reta, encolhidos contra o frio e contra o relógio. Onde Chronos exige urgência e economia de gestos, a rua torna-se apenas corredor de passagem, um intervalo utilitário entre um ponto e outro, esvaziado de encontro.",
+        "Em À bras ouverts, uma brecha inesperada abre-se nesse fluxo. De costas para a câmera, atravessando faixas de pedestres e calçadas parisienses, uma figura caminha sem destino certo sustentando sob a mochila uma envergadura rígida: dois braços anatômicos esfolados, pintados em acrílica sobre madeirite recortado, estendidos horizontalmente em direção ao que passa.",
+        "O passo é sereno, quase suspenso diante da pressa anônima ao redor. Ao carregar essa extensão pictórica pelo espaço público, em diálogo com os fragmentos anatômicos de Charogne e Rosa dos Ventos, a caminhada deixa de ser deslocamento para tornar-se escultura em trânsito e território de contemplação. Entre o peso da madeira e a leveza da deriva, a silhueta dilata a calçada: ao mesmo tempo em que oferece um abraço aberto ao ritmo indiferente da cidade, sua largura física incita os transeuntes a reduzir a velocidade, introduzindo uma pausa súbita no compasso automático da rua."
       ]
     },
     "imposition": {
       "title": "Imposition",
       "caption": [
-        "Data: 2011/2026",
-        "Série: 40 Fotografias coloridas",
+        "Data: 2011 a 2026",
+        "Série: 40 fotografias coloridas",
         "Dimensões: 25 x 34 cm (cada foto)."
       ],
       "paragraphs": [
-        "A série investiga as janelas cegas de Paris — vãos emparedados que atravessam as fachadas como marcas silenciosas do antigo imposto francês sobre portas e janelas. Ao transformar a passagem de luz e ar em matéria tributável no final do século XVIII, a lei levou proprietários a selar com pedra suas próprias aberturas, convertendo um cálculo fiscal em um gesto arquitetônico de defesa e censura.",
-        "Como num sonho que insiste em falar por meias-palavras, esses edifícios preservam a moldura e a sacada de ferro enquanto fecham as pálpebras diante da rua. O muro opaco guarda em segredo tudo o que permanece adormecido do lado de dentro, deixando escapar apenas uma fresta mínima de luz — um vestígio silencioso daquilo que habita por trás da pedra."
+        "A série investiga as janelas cegas de Paris, vãos emparedados que atravessam as fachadas como cicatrizes mudas do antigo imposto sobre portas e janelas, instaurado após a Revolução Francesa para encher os cofres da nação. Ao transformar a passagem de ar e claridade em matéria tributável, o Estado levou proprietários a selar com pedra suas próprias aberturas, privando sobretudo as habitações mais modestas de luz e ventilação e multiplicando doenças como o raquitismo e a tuberculose, uma violência social denunciada por Victor Hugo em Os Miseráveis.",
+        "Ao cobrar pelo simples direito de abrir os olhos para a rua, o poder revelou sua face opressora: a tentativa de cercar o devaneio, taxar o horizonte e emparedar a própria passagem onde a vida interior respira e sonha. Preservando molduras e sacadas de ferro diante da calçada, esses edifícios comportam-se como rostos forçados a fechar as pálpebras, numa arquitetura da coerção fiscal que confisca o céu e o ar para domesticar os corpos e o íntimo.",
+        "Como o catador que percorre a cidade recolhendo os rastros e resíduos desprezados pela história oficial, a fotografia detém-se nessas superfícies cegas para resgatar a memória que a pedra tenta calar. Em certos pontos, uma fresta mínima ainda escapa do reboco, vestígio teimoso de um olhar e de um sonho que se recusam a pagar o preço do apagamento."
       ]
     },
     "affiches": {
       "title": "Affichés",
       "caption": [
-        "Data: 2011/2026",
-        "Série: 40 Fotografias coloridas",
+        "Data: 2011 a 2026",
+        "Série: 40 fotografias coloridas",
         "Dimensões: variadas."
       ],
       "paragraphs": [
-        "A série registra as antigas inscrições Défense d'afficher — Loi du 29 juillet 1881 gravadas na pedra e no metal das fachadas de Paris. Celebrada pela história como o grande marco da liberdade de imprensa na França, a lei revela nas paredes da cidade o seu próprio paradoxo: ao mesmo tempo em que consagrava o direito de publicar, interditava os muros públicos onde os jornais eram colados. Em uma urbe marcada pelo analfabetismo, esses cartazes funcionavam como praças de escuta e leitura compartilhada, alimentando a palavra coletiva que inflamou insurreições como a Comuna.",
-        "Ao proibir o papel na parede sob o pretexto da ordem urbana, o poder empurrou a notícia para o jornal dobrado nas mãos — o primeiro instrumento de individualização da leitura, precursor silencioso das telas de bolso de hoje. Onde antes havia o encontro e o murmúrio da multidão diante da esquina, restaram as placas oxidadas, a pedra limpa e a solidão de cada olhar recolhido em si mesmo."
+        "A série registra as antigas inscrições Défense d'afficher gravadas na pedra e no metal das fachadas de Paris. Celebrada pela história como o grande marco da liberdade de imprensa na França, a lei de 29 de julho de 1881 revela nas paredes da cidade o seu próprio paradoxo: ao mesmo tempo em que consagrava o direito de publicar e multiplicava os cartazes pelas ruas, reservava certos muros públicos exclusivamente aos atos da autoridade, vedando ali o papel particular.",
+        "Antes dessa partilha, sobretudo nas horas de convulsão, as paredes funcionavam como uma imprensa a céu aberto, praças de escuta e leitura compartilhada onde até os que não sabiam ler participavam do murmúrio coletivo que inflamou insurreições como a Comuna. As inscrições anônimas e os cartazes davam voz aos que pouco espaço tinham para existir em público, transformando cada esquina em tribuna viva e inventiva.",
+        "A folha dobrada nas mãos já caminhava há séculos ao lado do papel colado, mas, à medida que a imprensa barateou e cada leitor passou a carregar o próprio exemplar, a notícia foi se recolhendo do muro para o bolso, ensaio discreto dos celulares de hoje. Como quem recolhe nos cantos da cidade os resíduos desprezados pela história oficial, a fotografia detém-se nessas placas oxidadas e muros pintados onde antes a multidão se reunia para debater. São vestígios materiais de uma palavra pública que cedeu lugar ao recolhimento de cada olhar voltado para si mesmo."
       ]
     },
     "metroville": {
@@ -167,8 +171,9 @@
         "Dimensões: variadas."
       ],
       "paragraphs": [
-        "A obra ergue cinco edifícios escalonados cujos andares se sobrepõem como uma cidade-colmeia em corte, onde o trânsito subterrâneo e o abrigo doméstico se fundem na mesma fachada. Nesses compartimentos densos e repetitivos, corpos inertes aguardam a passagem do próximo trem — cansados, exauridos, esvaziados de vida e de pathos, reduzidos à condição de corpos-máquina que percorrem sem liberdade o circuito fechado entre o trabalho, o deslocamento e o repouso mínimo de cada cela.",
-        "Como uma construção que sobe e recua em degraus rígidos, a composição encena a luta silenciosa desses corpos contra Chronos, o tempo implacável que tudo mede, acelera e consome. Entre letras soltas, passagens estreitas e vãos que apenas espelham outros vãos, a metrópole revela-se um relógio monumental onde a existência pulsa presa ao ritmo incessante de suas próprias engrenagens."
+        "A obra ergue cinco edifícios escalonados cujos andares se sobrepõem como uma cidade-colmeia em corte, onde o trânsito subterrâneo e o abrigo doméstico se fundem na mesma fachada. Nesses compartimentos densos e repetitivos, o deslocamento diário cristaliza-se em arquitetura e reduz o humano à condição de autômato, condenado a percorrer sem liberdade o circuito fechado entre o trabalho, o transporte e o repouso mínimo de cada cela.",
+        "Nos corredores onde a rua desaparece sob a terra, corpos inertes aguardam a passagem do próximo trem: cansados, exauridos, esvaziados de vida e de pathos, moldados apenas para produzir sob a disciplina exaustiva da urbe. Privados do acaso, do drible e do encontro que definem a experiência a céu aberto, os passageiros tornam-se engrenagens opacas de uma coreografia mecânica.",
+        "Como uma construção que sobe e recua em degraus rígidos, a composição encena a luta surda desses corpos contra Chronos, o tempo implacável que tudo mede, acelera e consome. Entre letras soltas e vãos que apenas espelham outros vãos, a metrópole revela-se um relógio monumental onde a existência pulsa presa ao seu próprio ritmo."
       ]
     },
     "reCycle": {
@@ -176,11 +181,12 @@
       "caption": [
         "Data: 2010",
         "Técnica: Desenho e técnica mista sobre fotografia",
-        "Formato: Livro de “Artista” — 37,7 x 27,9 cm — 142 p."
+        "Formato: Livro de artista, 37,7 x 27,9 cm, 142 páginas."
       ],
       "paragraphs": [
-        "A partir de um livro de retratos fotográficos de artistas do século XX (Close-up Novarro) adquirido em um sebo, este trabalho realiza um desvio situacionista (détournement) — apropriando-se de uma obra existente para subverter seu sentido original e voltar sua própria linguagem contra o sistema que a produziu. Ao intervir diretamente no catálogo, o projeto evidencia como a escala exagerada do livro e o isolamento do plano fechado retiram o artista de seu contexto social e histórico, transformando seu rosto em fetiche e marca publicitária sob a lógica do Espetáculo.",
-        "Esse domínio das imagens reflete a hegemonia patriarcal do mercado: o catálogo é composto majoritariamente por artistas homens e europeus, contando com a presença de apenas três mulheres e pouquíssimos nomes de fora da Europa. Ao sabotar essa engrenagem, a obra gera um (re)ciclo tanto do material descartado quanto dos discursos da indústria cultural, dissolvendo o culto aos ídolos para devolver à imagem uma nova mensagem política."
+        "A partir de um livro de retratos fotográficos de artistas do século XX (Close-up Novarro) adquirido em um sebo, este trabalho realiza um desvio situacionista (détournement), apropriando-se de uma obra existente para subverter seu sentido original e voltar sua própria linguagem contra o sistema que a produziu. Ao intervir diretamente no catálogo, o projeto evidencia como a escala exagerada do volume e o isolamento do plano fechado retiram o artista de seu contexto social e histórico, transformando seu rosto em fetiche e marca publicitária sob a lógica do Espetáculo.",
+        "Resgatado do comércio de livros usados, território onde os objetos descartados pela moda aguardam uma segunda vida, o volume revela a engrenagem discreta que fabrica mitos de genialidade. Esse domínio das imagens reflete a hegemonia patriarcal do mercado: o catálogo é composto majoritariamente por artistas homens e europeus, contando com a presença de apenas três mulheres e pouquíssimos nomes de fora da Europa.",
+        "Ao sabotar essa arquitetura de prestígio e trazer o jogo para o terreno da invenção manual, a obra gera um (re)ciclo tanto da matéria condenada ao descarte quanto dos discursos da indústria cultural. O culto passivo aos ídolos dissolve-se no gesto crítico, fazendo renascer da página rejeitada uma nova potência política."
       ]
     },
     "uneMontagneQuiDort": {
@@ -189,31 +195,34 @@
         "Vídeo colorido, estéreo, 3min41 (em loop), Paris, Hydra, 2010"
       ],
       "paragraphs": [
-        "Inspirado no romance Un homme qui dort, de Georges Perec, o vídeo aproxima em planos paralelos a queda lenta de uma gota d'água, um corpo deitado em suspensão e a silhueta distante de uma montanha. Ao lado da imagem, um traço escuro desenha-se sozinho sobre o branco, sem a mão visível de quem o conduz, contornando pouco a pouco os limites do corpo e, em seguida, o relevo que repousa no horizonte.",
-        "Entre a imobilidade humana e a massa silenciosa da paisagem, a obra interroga a passagem do tempo e o estado de indiferença diante do mundo. A linha que nasce do vazio une o íntimo ao geológico, revelando no ritmo mínimo do gotejar e da paisagem fragmentada a própria duração de uma existência suspensa."
+        "Inspirado no romance Un homme qui dort, de Georges Perec, o vídeo aproxima em planos paralelos a queda lenta de uma gota d'água, um corpo deitado em suspensão e a silhueta distante de uma montanha. Ao lado da imagem, uma linha escura brota sozinha sobre o branco, sem a mão visível de quem a conduz, abrindo uma fissura sutil no vazio até contornar pouco a pouco os limites do corpo e, em seguida, o relevo que repousa no horizonte.",
+        "Nesse recuo voluntário diante da linha reta e da pressa das avenidas, o traço que hesita e serpenteia encontra o seu próprio compasso, uma espécie de balanço íntimo e insubmisso que altera o ritmo previsto pelo relógio e faz da pausa um território vivo. A imobilidade deixa de ser ausência para tornar-se uma forma aguda de atenção, onde o gotejar contínuo da torneira assume a cadência de uma respiração alheia à agitação exterior.",
+        "Entre o repouso humano e a massa imóvel da paisagem, a obra interroga a passagem do tempo e o estado de indiferença diante do mundo. A fresta desenhada sobre o papel une o íntimo ao geológico, revelando na paisagem fragmentada a própria duração de uma existência suspensa."
       ]
     },
-    "interiorSemFronteiras": {
-      "title": "Interior sem fronteiras",
+    "laTraversee": {
+      "title": "La Traversée",
       "caption": [
-        "Data: 2004",
-        "Técnica: Acrílica sobre madeira, espelhos e mala"
+        "Data: 2008",
+        "Vídeo colorido, silencioso, 2min42 (em loop), Montreuil"
       ],
       "paragraphs": [
-        "Produzido originalmente para a exposição Uma viagem de 450 anos, no SESC Pompéia (São Paulo, 2004), este autorretrato ocupa o interior de uma mala de viagem revestida por espelhos que dissolvem os limites físicos do objeto, multiplicando o rosto e abrindo o espaço confinado para um horizonte sem fim. Em diálogo com a formação de São Paulo — metrópole moldada pelo fluxo contínuo de migrações —, a mala torna-se tanto um arquivo portátil de deslocamentos coletivos quanto o abrigo íntimo de quem carrega a própria casa entre territórios.",
-        "Refletido em múltiplos ângulos e frestas, o retrato encena a condição híbrida forjada ao longo de duas décadas longe do Brasil: um sujeito em travessia permanente, que já não cabe por inteiro na identidade brasileira nem na francesa. Entre o reflexo infinito e a borda estreita da bagagem, a obra transforma a errância em lugar de pertencimento, onde o interior expande-se justamente por não reconhecer fronteiras."
+        "No rigor do inverno de Montreuil, árvores nuas erguem seus galhos como veias expostas contra o céu, enquanto ao fundo fogos de artifício irrompem em cor e clarão sem tocar o chão. Entre a austeridade imóvel do orgânico e o brilho efêmero da festa, o vídeo constrói uma imagem feita de fusões, transparências e camadas que recusam uma leitura única.",
+        "Nas noites frias da periferia parisiense, o contraste entre a contenção dos gestos locais e a memória vibrante das celebrações brasileiras instaura uma tensão rítmica entre duas geografias afetivas. A rua estrangeira, observada com os olhos de quem carrega outras cadências e modos de celebrar na lembrança, torna-se palco de uma fricção sensível entre o que se vê e o que se sente.",
+        "Mais do que uma distância medida em quilômetros, a travessia atravessa rituais, temperaturas e formas de habitar o mundo. No limiar entre a luz fria de um novo horizonte e o calor guardado no corpo, a paisagem externa infiltra-se na interna, encenando a experiência delicada do entre-lugar."
       ]
     },
     "charogne": {
       "title": "Charogne",
       "caption": [
         "Data: 2006",
-        "Técnica: Acrílica sobre madeirite recortado e Xilogravura",
-        "Dimensões: variáveis."
+        "Técnica: Acrílica sobre madeirite recortado e xilogravura",
+        "Dimensões: variadas."
       ],
       "paragraphs": [
-        "Inspirada no poema Une Charogne, de Charles Baudelaire, a instalação suspende no espaço fragmentos anatômicos recortados — braços esfolados, pernas, cabeças e silhuetas negras que flutuam como peças cientificamente dissecadas. Nascidas de uma mesma origem material, a pintura sobre madeira e a xilogravura impressa em papel — ele próprio extrato da madeira — prolongam o gesto manual em dois tempos complementares: enquanto o pincel constrói a carne em camadas, a goiva sulca a matriz e transfere sua marca para a fibra da folha, fazendo do próprio fazer uma dissecação sensível da matéria. Ao caminhar por entre esses planos suspensos, o visitante ativa uma dimensão temporal em que os membros se sobrepõem e recompõem novos personagens a cada ângulo, num silêncio onde vida e morte roçam-se sem grito.",
-        "Em diálogo transversal com o \"corpo sem órgãos\" de Antonin Artaud, a obra recusa a totalidade idealizada da imagem contemporânea para escavar o limite do finito e acolher os restos que a norma rejeita. Assim como nos versos de Baudelaire, que não abdicam de uma beleza excêntrica mesmo diante da decomposição, a continuidade entre a madeira pintada, a matriz gravada e a papel expõe entranhas e músculos em estado bruto — lembrando-nos, com frieza poética, que por trás de toda representação também somos matéria, fibra e carcaça."
+        "Inspirada no poema Une Charogne, de Charles Baudelaire, a instalação suspende no espaço fragmentos anatômicos recortados: braços esfolados, pernas, cabeças e silhuetas negras que flutuam como peças cientificamente dissecadas. Nascidas de uma mesma origem material, a pintura sobre madeira e a xilogravura impressa em papel (ele próprio extrato da madeira) prolongam o gesto manual em dois tempos complementares: enquanto o pincel constrói a carne em camadas, a goiva sulca a matriz e transfere sua marca para a fibra da folha, fazendo do próprio fazer uma dissecação sensível da matéria.",
+        "Ao caminhar por entre esses planos suspensos, o visitante é convidado a abandonar a contemplação estática e percorrer a sala como quem atravessa uma paisagem em movimento. A cada passo, os membros se sobrepõem e recompõem novos personagens no espaço, instaurando uma quietude tensa onde vida e morte se entrelaçam sem grito, figura de uma não-figura diante de um mundo sem rosto.",
+        "Em diálogo transversal com o \"corpo sem órgãos\" de Antonin Artaud, a obra recusa a totalidade idealizada da imagem contemporânea para escavar o limite do finito e acolher aquilo que uma ordem de descarte costuma rejeitar. Assim como nos versos de Baudelaire, que não abdicam de uma beleza excêntrica mesmo diante da decomposição, a continuidade entre madeira, matriz e papel lembra-nos que por trás de toda representação também somos matéria, fibra e carcaça."
       ]
     },
     "justWalk": {
@@ -224,8 +233,21 @@
         "Duração: 1min 36s (loop)"
       ],
       "paragraphs": [
-        "Nascida do encontro entre o gesto ancestral da gravura em metal (etching) e a animação digital, a obra constrói uma metáfora visual sobre o sujeito contemporâneo e seu embate incessante com o tempo. Entre o sulco lento corroído na chapa e o fluxo acelerado da imagem em movimento, uma figura avança em marcha contínua — ecoando os corpos-máquina exaustos de Metroville diante de Chronos, mas agora reduzidos ao puro ato de caminhar sem descanso nem destino.",
-        "Assim como a linha que se desenha na imobilidade suspensa de Une montagne qui dort, o passo repetitivo revela a duração de uma existência presa à própria engrenagem do deslocamento. Ao colocar em tensão o tempo vagaroso da matéria gravada e a cadência mecânica da tela, a animação transforma o simples caminhar em um retrato silencioso da pressa moderna: seguimos adiante sem parar, apenas para permanecer no mesmo lugar."
+        "Disposta em dois planos paralelos, a obra coloca em confronto duas maneiras opostas de atravessar o tempo. De um lado, uma figura gravada em metal corre cada vez mais rápido em direção ao observador, mas, num paradoxo óptico implacável, afasta-se progressivamente à medida que acelera, aprisionada no esforço exaustivo de quem consome toda a própria energia sem jamais alcançar o encontro.",
+        "Ao lado, uma segunda figura percorre a cena em marcha serena e despreocupada, sustentando sempre o mesmo compasso leve e indiferente à urgência ao redor. Como o caminhante que conhece as manhas da rua e recusa dobrar o próprio corpo à disciplina do relógio, esse passo constante devolve ao sujeito a posse de sua duração, contrastando com a agitação estéril da corrida moderna.",
+        "Ao tensionar o tempo vagaroso corroído na chapa de metal e a cadência da animação digital, o díptico constrói uma metáfora incisiva sobre o sujeito contemporâneo. Enquanto a pressa transforma o movimento em fuga e distanciamento, o simples ato de caminhar no próprio ritmo revela-se uma forma sutil de insubmissão."
+      ]
+    },
+    "interiorSemFronteiras": {
+      "title": "Interior sem fronteiras",
+      "caption": [
+        "Data: 2004",
+        "Técnica: Acrílica sobre madeira, espelhos e mala"
+      ],
+      "paragraphs": [
+        "Produzido originalmente para a exposição Uma viagem de 450 anos, no SESC Pompéia (São Paulo, 2004), este autorretrato ocupa o interior de uma mala de viagem revestida por espelhos que dissolvem os limites físicos do objeto, multiplicando o rosto e abrindo o espaço confinado para um horizonte sem fim. Em diálogo com a formação de São Paulo, metrópole moldada pelo fluxo contínuo de migrações, a mala torna-se tanto um arquivo portátil de deslocamentos coletivos quanto o abrigo íntimo de quem carrega a própria casa entre territórios.",
+        "Como o viajante que faz da própria travessia a sua morada e aprende a inventar pertencimento no precário, a peça guarda no avesso da bagagem a memória das chegadas e partidas que desenham a fisionomia das grandes cidades. O espaço doméstico, reduzido à escala mínima de um objeto de mão, expande-se por meio do reflexo até abarcar a vastidão de mundos superpostos.",
+        "Refletido em múltiplos ângulos e frestas, o retrato encena a condição híbrida forjada ao longo de duas décadas longe do Brasil: um sujeito em trânsito permanente, que já não cabe por inteiro na identidade brasileira nem na francesa. Entre o espelho infinito e a borda estreita da mala, a errância transforma-se em lugar de reinvenção."
       ]
     }
   },
@@ -233,6 +255,198 @@
     "comingSoon": "Em breve",
     "inPreparation": "Conteúdo em preparação.",
     "backHome": "← Voltar para o início"
+  },
+  "bioPage": {
+    "title": "Bio / CV",
+    "intro": [
+      "Tiago Fazito (Belo Horizonte, MG) é artista visual e arte-educador. Sua pesquisa transita entre pintura, gravura, fotografia, vídeo e instalação, investigando o corpo no espaço urbano, a memória dos deslocamentos e as tensões entre o tempo íntimo e o ritmo da metrópole."
+    ],
+    "sections": [
+      {
+        "heading": "Formação Acadêmica",
+        "items": [
+          {
+            "year": "2010",
+            "title": "Mestrado em Arte Contemporânea e Novas Mídias",
+            "details": "Universidade Paris VIII, Saint-Denis, França."
+          },
+          {
+            "year": "2008",
+            "title": "Bacharelado em Artes Plásticas",
+            "details": "Universidade Paris VIII, Saint-Denis, França."
+          },
+          {
+            "year": "2000",
+            "title": "Bacharelado em Pintura",
+            "details": "Escola de Belas Artes, UFMG, Belo Horizonte, MG."
+          }
+        ]
+      },
+      {
+        "heading": "Exposições Individuais",
+        "items": [
+          {
+            "year": "2026",
+            "title": "Travessia",
+            "details": "Instituto Pedro Moraleida Bernardes (iPMB), Belo Horizonte, MG."
+          },
+          {
+            "year": "2018",
+            "title": "Résidence Atelier Bis",
+            "details": "Paris, França."
+          },
+          {
+            "year": "2017",
+            "title": "Arts et Madeleines",
+            "details": "Galerie Picot-Le Roy, Paris, França."
+          },
+          {
+            "year": "2006",
+            "title": "Charogne",
+            "details": "Galeria da CEMIG, Belo Horizonte, MG.",
+            "slug": "/trabalhos/charogne"
+          }
+        ]
+      },
+      {
+        "heading": "Exposições Coletivas",
+        "items": [
+          {
+            "year": "2018",
+            "title": "Brésil trois points",
+            "details": "Espace Bateau-Lavoir, Paris, França."
+          },
+          {
+            "year": "2014",
+            "title": "Entre Deux",
+            "details": "Galerie Michel Journiac, Universidade Paris 1 Panthéon-Sorbonne, Paris, França."
+          },
+          {
+            "year": "2012",
+            "title": "Figures du déplacement",
+            "details": "6B, Saint-Denis, França."
+          },
+          {
+            "year": "2010",
+            "title": "Cartiers sensibles",
+            "details": "CFDT, Paris, França."
+          },
+          {
+            "year": "2010",
+            "title": "Brain is a machine",
+            "details": "Mirroiterie, Paris, França."
+          },
+          {
+            "year": "2008",
+            "title": "Os Brasileiros",
+            "details": "Carmichael Gallery, West Hollywood, Califórnia."
+          },
+          {
+            "year": "2007",
+            "title": "Delirium Tremens",
+            "details": "Carmichael Gallery, West Hollywood, Califórnia."
+          },
+          {
+            "year": "2006",
+            "title": "Illustrator 1.0",
+            "details": "House of Palomino, São Paulo, SP."
+          },
+          {
+            "year": "2006",
+            "title": "5vs1",
+            "details": "Atelier Mama Cadela, Belo Horizonte, MG."
+          },
+          {
+            "year": "2005",
+            "title": "Prix Signatures 2005",
+            "details": "Galerie Siret, Paris, França."
+          },
+          {
+            "year": "2005",
+            "title": "Tridimensional na Arte Contemporânea",
+            "details": "Centro Cultural Usiminas, Ipatinga, MG."
+          },
+          {
+            "year": "2004",
+            "title": "Bagagem Mineira",
+            "details": "Biblioteca Pública, Belo Horizonte, MG."
+          },
+          {
+            "year": "2004",
+            "title": "5vs1",
+            "details": "Galeria de Arte do Sesi Minas, Belo Horizonte, MG."
+          },
+          {
+            "year": "2004",
+            "title": "Uma viagem de 450 anos (Interior sem fronteiras)",
+            "details": "SESC Pompéia, São Paulo, SP.",
+            "slug": "/trabalhos/interior-sem-fronteiras"
+          },
+          {
+            "year": "2003",
+            "title": "Tridimensional na Arte Contemporânea",
+            "details": "MAC de São Paulo, Pavilhão Ciccillo Matarazzo, São Paulo, SP."
+          },
+          {
+            "year": "2002",
+            "title": "Resumo Hoje",
+            "details": "Galeria da Telemar, Belo Horizonte, MG."
+          },
+          {
+            "year": "2001",
+            "title": "Dois Pontos",
+            "details": "Galeria de Arte do Espaço Cultural CEMIG, Belo Horizonte, MG."
+          },
+          {
+            "year": "2000",
+            "title": "XIII Integrarte",
+            "details": "Centro Cultural UFMG, Belo Horizonte, MG."
+          }
+        ]
+      },
+      {
+        "heading": "Eventos & Performances",
+        "items": [
+          {
+            "year": "2010",
+            "title": "YouTube Foundfootage",
+            "details": "Vídeo-performance coletiva no Festival Hors Pistes, Centre Pompidou, Paris, França."
+          },
+          {
+            "year": "2010",
+            "title": "Ben Patterson's Fluxus Conspectus",
+            "details": "Participação em performance do artista Fluxus na Maison Rouge, Paris, França."
+          },
+          {
+            "year": "2009",
+            "title": "Nuit Blanche",
+            "details": "Instalação interativa em Aubervilliers, França."
+          },
+          {
+            "year": "2006",
+            "title": "Pintura além da Pintura",
+            "details": "Ateliê coletivo realizado pelo Centro de Experimentação e Informação de Arte (CEIA), Belo Horizonte, MG."
+          }
+        ]
+      },
+      {
+        "heading": "Transmissão & Ensino",
+        "items": [
+          {
+            "year": "2010–2012",
+            "title": "Artista-educador (Ateliê Multimídia e Arte Digital)",
+            "details": "Maison Populaire de Montreuil (escola de Educação Popular), Montreuil, França.",
+            "subitems": [
+              "2012 — Ville percussive & Festival Vision'R: performance de VJing e percussão aumentada criada com os adolescentes dos ateliês de bateria e multimídia em colaboração com Cyril Hernandez, Angie Eng e Olivier Phanvantham.",
+              "2012 — Points de vue: ateliês de sensibilização e experimentação audiovisual no espaço urbano para turmas escolares a partir do CE1, conduzidos com Jocelyne Quélo.",
+              "2011 — Composer avec la lumière et le mouvement: visitas-ateliês escolares de iniciação à arte cinética e light painting a partir da exposição Cyclophones, conduzidas com Jocelyne Quélo.",
+              "2011 — Cabaret Maison #1: performance de VJing ao vivo realizada por seis adolescentes do ateliê multimídia sob orientação de Angie Eng e Tiago Fazito.",
+              "2011 — Jardin sonore: projeto Arthécimus de criação de um jardim sonoro, luminoso e poético ao ar livre com 24 crianças dos centros Daniel Renoult e Jules Verne, em colaboração com Édouard Sufrin."
+            ]
+          }
+        ]
+      }
+    ]
   },
   "common": {
     "scrollToTop": "Voltar ao topo"

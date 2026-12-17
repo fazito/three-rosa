@@ -86,30 +86,4 @@
   }
 }
 
-/* Estilização do Loader 3D */
-.loader-container {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  color: config.$color-white;
-  font-size: 14px;
-  gap: 12px;
-  background: rgba(0, 0, 0, 0.6);
-  padding: 20px;
-  border-radius: 8px;
-  pointer-events: none;
 
-  .spinner {
-    width: 30px;
-    height: 30px;
-    border: 3px solid rgba(255, 255, 255, 0.1);
-    border-radius: 50%;
-    border-top-color: config.$color-pink; 
-    animation: spin 1s ease-in-out infinite;
-  }
-}
-
-@keyframes spin {
-  to { transform: rotate(360deg); }
-}
